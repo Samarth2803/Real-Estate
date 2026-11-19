@@ -1,0 +1,25 @@
+{
+  "name": "real-estate-hub",
+  "version": "1.0.0",
+  "description": "Real Estate Hub – AI-Powered Property Discovery, Price Prediction and Recommendation Platform",
+  "scripts": {
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"cyan,magenta\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build:frontend": "npm --prefix frontend run build"
+  },
+  "keywords": [
+    "real-estate",
+    "machine-learning",
+    "react",
+    "node",
+    "express",
+    "mongodb"
+  ],
+  "author": "Final Year CSE Project",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

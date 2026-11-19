@@ -1,0 +1,1501 @@
+city,locality,property_type,area_sqft,bhk,bathrooms,property_age,furnishing,parking,price_inr,price_per_sqft
+Kolhapur,Rajarampuri,Row House,577,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,3305000,5728
+Kolhapur,Nagala Park,Bungalow / Villa,2834,5+ BHK,5,10+ years,Unfurnished,2 Covered,14975000,5284
+Satara,Camp,Commercial Space,1606,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10830000,6743
+Kolhapur,Shahupuri,Bungalow / Villa,3760,4 BHK,4,New (0-1 yrs),Unfurnished,2 Covered,29980000,7973
+Sangli,Vishrambag,Commercial Space,1498,Commercial,1,5-10 years,Unfurnished,Customer Parking,8140000,5434
+Sangli,Vishrambag,Flat / Apartment,578,1 BHK,1,New (0-1 yrs),Semi-Furnished,1 Covered,2430000,4204
+Kolhapur,Ruikar Colony,Bungalow / Villa,2558,4 BHK,4,3-5 years,Unfurnished,2 Covered,14690000,5743
+Kolhapur,Shahupuri,Residential Plot,2202,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8760000,3978
+Kolhapur,Nagala Park,Row House,578,1 BHK,1,3-5 years,Unfurnished,Open Parking,3070000,5311
+Sangli,Vishrambag,Commercial Space,1210,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,8020000,6628
+Sangli,Gaonbhag,Residential Plot,2835,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6910000,2437
+Satara,Camp,Flat / Apartment,559,1 BHK,1,1-3 years,Fully Furnished,Open Parking,2320000,4150
+Kolhapur,New Shahupuri,Residential Plot,2229,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7990000,3585
+Kolhapur,Tarabai Park,Residential Plot,2292,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9485000,4138
+Kolhapur,Kalamba,Bungalow / Villa,2729,3 BHK,3,3-5 years,Fully Furnished,2 Covered,13810000,5060
+Kolhapur,Tarabai Park,Row House,1509,3 BHK,3,1-3 years,Fully Furnished,1 Covered,11395000,7551
+Kolhapur,Rajarampuri,Residential Plot,2527,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7955000,3148
+Sangli,Vishrambag,Flat / Apartment,665,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,2685000,4038
+Kolhapur,Shahupuri,Bungalow / Villa,3151,4 BHK,4,1-3 years,Fully Furnished,2 Covered,28150000,8934
+Kolhapur,Nagala Park,Residential Plot,2023,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7485000,3700
+Sangli,Gaonbhag,Residential Plot,3049,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6960000,2283
+Kolhapur,Rajarampuri,Residential Plot,3468,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10825000,3121
+Kolhapur,Rajarampuri,Bungalow / Villa,1938,3 BHK,3,New (0-1 yrs),Semi-Furnished,2 Covered,13010000,6713
+Pune,Baner,Residential Plot,3136,Plot,0,New (0-1 yrs),Unfurnished,Roadside,17815000,5681
+Pune,Kothrud,Flat / Apartment,1470,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,13540000,9211
+Kolhapur,Tarabai Park,Flat / Apartment,1023,2 BHK,2,1-3 years,Unfurnished,1 Covered,5620000,5494
+Kolhapur,Shahupuri,Row House,977,2 BHK,2,5-10 years,Unfurnished,1 Covered,5675000,5809
+Kolhapur,Rajarampuri,Flat / Apartment,562,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,2585000,4600
+Pune,Hinjewadi,Flat / Apartment,985,2 BHK,2,3-5 years,Semi-Furnished,Open Parking,7465000,7579
+Kolhapur,Rajarampuri,Residential Plot,3420,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10410000,3044
+Kolhapur,New Shahupuri,Residential Plot,3375,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10465000,3101
+Kolhapur,Shahupuri,Flat / Apartment,1284,3 BHK,3,1-3 years,Fully Furnished,Open Parking,9030000,7033
+Kolhapur,Rajarampuri,Residential Plot,1535,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5015000,3267
+Kolhapur,Ruikar Colony,Row House,600,1 BHK,1,3-5 years,Unfurnished,Open Parking,2650000,4417
+Kolhapur,Ruikar Colony,Flat / Apartment,637,1 BHK,1,10+ years,Fully Furnished,1 Covered,2450000,3846
+Kolhapur,Shahupuri,Row House,582,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,4500000,7732
+Kolhapur,Kasba Bawada,Flat / Apartment,587,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,2190000,3731
+Kolhapur,Ruikar Colony,Bungalow / Villa,3207,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,15445000,4816
+Kolhapur,Tarabai Park,Commercial Space,966,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,9225000,9550
+Kolhapur,Kasba Bawada,Bungalow / Villa,3318,4 BHK,4,5-10 years,Fully Furnished,2 Covered,16525000,4980
+Kolhapur,Shahupuri,Residential Plot,1347,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5790000,4298
+Kolhapur,Shahupuri,Flat / Apartment,1036,2 BHK,2,3-5 years,Unfurnished,1 Covered,6135000,5922
+Kolhapur,Kalamba,Residential Plot,1833,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4170000,2275
+Pune,Hinjewadi,Flat / Apartment,605,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,4580000,7570
+Kolhapur,Rajarampuri,Commercial Space,855,Commercial,1,5-10 years,Unfurnished,Customer Parking,5720000,6690
+Pune,Baner,Flat / Apartment,1348,3 BHK,3,3-5 years,Semi-Furnished,Open Parking,11460000,8501
+Kolhapur,Kalamba,Residential Plot,2556,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5125000,2005
+Pune,Wakad,Flat / Apartment,672,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,5590000,8318
+Kolhapur,Kalamba,Residential Plot,1978,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4235000,2141
+Kolhapur,Nagala Park,Row House,885,2 BHK,2,3-5 years,Fully Furnished,Open Parking,6295000,7113
+Sangli,Gaonbhag,Commercial Space,1068,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,6705000,6278
+Kolhapur,Kalamba,Bungalow / Villa,3060,5+ BHK,5,5-10 years,Semi-Furnished,2 Covered,13755000,4495
+Kolhapur,Nagala Park,Commercial Space,1587,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,13065000,8233
+Kolhapur,New Shahupuri,Bungalow / Villa,3149,3 BHK,3,10+ years,Semi-Furnished,2 Covered,18690000,5935
+Kolhapur,Nagala Park,Row House,570,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,3510000,6158
+Kolhapur,Tarabai Park,Commercial Space,1248,Commercial,1,5-10 years,Unfurnished,Customer Parking,10330000,8277
+Kolhapur,Rajarampuri,Flat / Apartment,962,2 BHK,2,10+ years,Unfurnished,Open Parking,3505000,3643
+Kolhapur,New Shahupuri,Bungalow / Villa,3441,4 BHK,4,10+ years,Fully Furnished,2 Covered,21495000,6247
+Satara,Sadar Bazar,Residential Plot,3026,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7415000,2450
+Satara,Sadar Bazar,Bungalow / Villa,3520,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,13970000,3969
+Kolhapur,Tarabai Park,Row House,589,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,3620000,6146
+Kolhapur,Shahupuri,Bungalow / Villa,1931,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,16710000,8654
+Kolhapur,Kalamba,Commercial Space,1596,Commercial,1,10+ years,Unfurnished,Customer Parking,7170000,4492
+Sangli,Gaonbhag,Commercial Space,1502,Commercial,1,5-10 years,Unfurnished,Customer Parking,7550000,5027
+Kolhapur,Kalamba,Row House,1597,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,6365000,3986
+Kolhapur,Kalamba,Residential Plot,1311,Plot,0,New (0-1 yrs),Unfurnished,Roadside,2795000,2132
+Kolhapur,New Shahupuri,Bungalow / Villa,1902,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,11870000,6241
+Kolhapur,Kalamba,Row House,979,2 BHK,2,5-10 years,Unfurnished,1 Covered,3410000,3483
+Pune,Kothrud,Flat / Apartment,583,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,5115000,8774
+Pune,Hinjewadi,Row House,935,2 BHK,2,10+ years,Fully Furnished,1 Covered,7140000,7636
+Kolhapur,Rajarampuri,Row House,1596,3 BHK,3,5-10 years,Semi-Furnished,1 Covered,7800000,4887
+Pune,Kothrud,Row House,1557,3 BHK,3,10+ years,Unfurnished,1 Covered,12845000,8250
+Kolhapur,Ruikar Colony,Flat / Apartment,1100,2 BHK,2,5-10 years,Unfurnished,Open Parking,4660000,4236
+Kolhapur,Shahupuri,Commercial Space,760,Commercial,1,10+ years,Semi-Furnished,Customer Parking,7385000,9717
+Kolhapur,Kasba Bawada,Row House,542,1 BHK,1,5-10 years,Semi-Furnished,1 Covered,2295000,4234
+Sangli,Vishrambag,Commercial Space,1065,Commercial,1,5-10 years,Unfurnished,Customer Parking,5900000,5540
+Kolhapur,Kasba Bawada,Residential Plot,2331,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5955000,2555
+Kolhapur,Nagala Park,Commercial Space,1400,Commercial,1,5-10 years,Unfurnished,Customer Parking,11290000,8064
+Kolhapur,Rajarampuri,Flat / Apartment,963,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,5275000,5478
+Kolhapur,Ruikar Colony,Commercial Space,1527,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,11710000,7669
+Kolhapur,Nagala Park,Flat / Apartment,1348,3 BHK,3,New (0-1 yrs),Semi-Furnished,1 Covered,7475000,5545
+Kolhapur,Kasba Bawada,Flat / Apartment,595,1 BHK,1,3-5 years,Unfurnished,1 Covered,2020000,3395
+Kolhapur,Kasba Bawada,Flat / Apartment,661,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,2565000,3880
+Kolhapur,New Shahupuri,Commercial Space,1302,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,10295000,7907
+Kolhapur,Tarabai Park,Commercial Space,1407,Commercial,1,10+ years,Unfurnished,Customer Parking,11135000,7914
+Kolhapur,Kasba Bawada,Flat / Apartment,550,1 BHK,1,5-10 years,Fully Furnished,1 Covered,2235000,4064
+Sangli,Gaonbhag,Row House,1567,3 BHK,3,10+ years,Unfurnished,1 Covered,5165000,3296
+Kolhapur,Tarabai Park,Bungalow / Villa,2291,3 BHK,3,New (0-1 yrs),Fully Furnished,2 Covered,18150000,7922
+Kolhapur,New Shahupuri,Row House,579,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,3200000,5527
+Pune,Hinjewadi,Flat / Apartment,1365,3 BHK,3,1-3 years,Fully Furnished,Open Parking,10455000,7659
+Kolhapur,Kasba Bawada,Residential Plot,2382,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5955000,2500
+Satara,Sadar Bazar,Residential Plot,3411,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8085000,2370
+Kolhapur,Kalamba,Row House,1378,3 BHK,3,New (0-1 yrs),Unfurnished,1 Covered,5835000,4234
+Kolhapur,Kasba Bawada,Residential Plot,1364,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3265000,2394
+Sangli,Vishrambag,Residential Plot,2985,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8905000,2983
+Satara,Sadar Bazar,Commercial Space,1082,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,7035000,6502
+Kolhapur,New Shahupuri,Row House,1455,3 BHK,3,New (0-1 yrs),Fully Furnished,Open Parking,9130000,6275
+Kolhapur,Kalamba,Residential Plot,1204,Plot,0,New (0-1 yrs),Unfurnished,Roadside,2900000,2409
+Kolhapur,Ruikar Colony,Residential Plot,3241,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9900000,3055
+Kolhapur,Kasba Bawada,Residential Plot,1736,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4280000,2465
+Kolhapur,Rajarampuri,Residential Plot,2180,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7260000,3330
+Kolhapur,Kalamba,Flat / Apartment,549,1 BHK,1,New (0-1 yrs),Semi-Furnished,1 Covered,2260000,4117
+Kolhapur,Kasba Bawada,Commercial Space,1388,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,9265000,6675
+Kolhapur,Shahupuri,Flat / Apartment,1062,2 BHK,2,10+ years,Semi-Furnished,Open Parking,5200000,4896
+Kolhapur,New Shahupuri,Bungalow / Villa,2714,5+ BHK,5,3-5 years,Semi-Furnished,2 Covered,17500000,6448
+Kolhapur,New Shahupuri,Row House,581,1 BHK,1,5-10 years,Fully Furnished,1 Covered,3655000,6291
+Kolhapur,New Shahupuri,Commercial Space,1190,Commercial,1,5-10 years,Unfurnished,Customer Parking,7730000,6496
+Sangli,Vishrambag,Commercial Space,604,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,4120000,6821
+Pune,Kothrud,Commercial Space,942,Commercial,1,10+ years,Semi-Furnished,Customer Parking,12820000,13609
+Kolhapur,Ruikar Colony,Residential Plot,2756,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7960000,2888
+Satara,Camp,Residential Plot,1480,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3800000,2568
+Pune,Kothrud,Commercial Space,601,Commercial,1,5-10 years,Unfurnished,Customer Parking,7540000,12546
+Kolhapur,Ruikar Colony,Flat / Apartment,1033,2 BHK,2,5-10 years,Semi-Furnished,1 Covered,4210000,4076
+Kolhapur,Shahupuri,Bungalow / Villa,2158,3 BHK,3,5-10 years,Fully Furnished,2 Covered,17210000,7975
+Kolhapur,Nagala Park,Commercial Space,1706,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,13790000,8083
+Satara,Sadar Bazar,Residential Plot,1847,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4120000,2231
+Kolhapur,Kasba Bawada,Commercial Space,912,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,5650000,6195
+Kolhapur,Nagala Park,Commercial Space,1571,Commercial,1,10+ years,Semi-Furnished,Customer Parking,11985000,7629
+Kolhapur,Kalamba,Row House,664,1 BHK,1,New (0-1 yrs),Fully Furnished,Open Parking,3060000,4608
+Kolhapur,Ruikar Colony,Bungalow / Villa,3103,3 BHK,3,3-5 years,Fully Furnished,2 Covered,20395000,6573
+Pune,Kothrud,Flat / Apartment,1075,2 BHK,2,10+ years,Unfurnished,Open Parking,8330000,7749
+Sangli,Gaonbhag,Bungalow / Villa,2211,3 BHK,3,3-5 years,Fully Furnished,2 Covered,11965000,5412
+Kolhapur,Shahupuri,Row House,1001,2 BHK,2,3-5 years,Fully Furnished,1 Covered,8495000,8487
+Kolhapur,Nagala Park,Commercial Space,1541,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,15520000,10071
+Kolhapur,Tarabai Park,Commercial Space,1154,Commercial,1,10+ years,Semi-Furnished,Customer Parking,9580000,8302
+Kolhapur,Nagala Park,Commercial Space,451,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3300000,7317
+Kolhapur,New Shahupuri,Row House,1459,3 BHK,3,1-3 years,Unfurnished,1 Covered,7465000,5117
+Kolhapur,Tarabai Park,Bungalow / Villa,3617,5+ BHK,5,5-10 years,Unfurnished,2 Covered,23175000,6407
+Satara,Camp,Commercial Space,1741,Commercial,1,5-10 years,Unfurnished,Customer Parking,10230000,5876
+Kolhapur,Ruikar Colony,Bungalow / Villa,2708,4 BHK,4,3-5 years,Unfurnished,2 Covered,13560000,5007
+Kolhapur,Ruikar Colony,Flat / Apartment,991,2 BHK,2,New (0-1 yrs),Unfurnished,Open Parking,4180000,4218
+Kolhapur,Rajarampuri,Flat / Apartment,974,2 BHK,2,10+ years,Unfurnished,1 Covered,3645000,3742
+Kolhapur,Nagala Park,Bungalow / Villa,2472,3 BHK,3,New (0-1 yrs),Fully Furnished,2 Covered,19745000,7987
+Kolhapur,Shahupuri,Residential Plot,2226,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8640000,3881
+Pune,Kothrud,Row House,670,1 BHK,1,New (0-1 yrs),Semi-Furnished,1 Covered,7135000,10649
+Kolhapur,Tarabai Park,Commercial Space,1318,Commercial,1,10+ years,Semi-Furnished,Customer Parking,10720000,8134
+Kolhapur,Rajarampuri,Residential Plot,2435,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8015000,3292
+Kolhapur,New Shahupuri,Commercial Space,1273,Commercial,1,5-10 years,Unfurnished,Customer Parking,10085000,7922
+Kolhapur,Tarabai Park,Row House,1325,3 BHK,3,1-3 years,Unfurnished,Open Parking,8870000,6694
+Kolhapur,Ruikar Colony,Commercial Space,1623,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,11315000,6972
+Kolhapur,Tarabai Park,Residential Plot,2080,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8005000,3849
+Kolhapur,Ruikar Colony,Commercial Space,1216,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,9210000,7574
+Sangli,Vishrambag,Commercial Space,537,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,3345000,6229
+Sangli,Vishrambag,Residential Plot,1445,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4310000,2983
+Kolhapur,Tarabai Park,Commercial Space,1124,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,12455000,11081
+Kolhapur,Tarabai Park,Residential Plot,3278,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11845000,3613
+Kolhapur,Tarabai Park,Row House,1438,3 BHK,3,3-5 years,Unfurnished,1 Covered,9380000,6523
+Kolhapur,Rajarampuri,Residential Plot,2295,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6625000,2887
+Sangli,Gaonbhag,Row House,566,1 BHK,1,10+ years,Unfurnished,Open Parking,1725000,3048
+Kolhapur,Rajarampuri,Flat / Apartment,1521,3 BHK,3,5-10 years,Unfurnished,Open Parking,6515000,4283
+Kolhapur,Ruikar Colony,Residential Plot,1547,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4035000,2608
+Kolhapur,Tarabai Park,Row House,1067,2 BHK,2,10+ years,Semi-Furnished,Open Parking,5970000,5595
+Kolhapur,Ruikar Colony,Commercial Space,627,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3950000,6300
+Kolhapur,Nagala Park,Commercial Space,1627,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,13450000,8267
+Kolhapur,Shahupuri,Row House,1017,2 BHK,2,New (0-1 yrs),Unfurnished,Open Parking,7430000,7306
+Kolhapur,Nagala Park,Residential Plot,3488,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13570000,3890
+Kolhapur,Kalamba,Flat / Apartment,859,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,3475000,4045
+Kolhapur,Kalamba,Row House,623,1 BHK,1,3-5 years,Unfurnished,1 Covered,2405000,3860
+Kolhapur,Kalamba,Flat / Apartment,631,1 BHK,1,5-10 years,Fully Furnished,1 Covered,2345000,3716
+Pune,Wakad,Bungalow / Villa,1956,5+ BHK,5,New (0-1 yrs),Fully Furnished,2 Covered,24070000,12306
+Sangli,Gaonbhag,Bungalow / Villa,2283,3 BHK,3,3-5 years,Unfurnished,2 Covered,9415000,4124
+Kolhapur,Tarabai Park,Bungalow / Villa,3748,5+ BHK,5,5-10 years,Semi-Furnished,2 Covered,27805000,7419
+Kolhapur,Ruikar Colony,Row House,632,1 BHK,1,5-10 years,Unfurnished,Open Parking,2860000,4525
+Kolhapur,Rajarampuri,Row House,1287,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,5970000,4639
+Kolhapur,Tarabai Park,Residential Plot,3276,Plot,0,New (0-1 yrs),Unfurnished,Roadside,12515000,3820
+Kolhapur,Rajarampuri,Commercial Space,1570,Commercial,1,3-5 years,Unfurnished,Customer Parking,11955000,7615
+Kolhapur,Rajarampuri,Commercial Space,611,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,5415000,8863
+Kolhapur,New Shahupuri,Commercial Space,1473,Commercial,1,3-5 years,Unfurnished,Customer Parking,11645000,7906
+Kolhapur,Ruikar Colony,Residential Plot,1414,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4395000,3108
+Kolhapur,Tarabai Park,Residential Plot,2783,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10265000,3688
+Pune,Wakad,Flat / Apartment,1589,3 BHK,3,3-5 years,Unfurnished,Open Parking,11610000,7306
+Kolhapur,Kasba Bawada,Residential Plot,2742,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7625000,2781
+Kolhapur,Kalamba,Residential Plot,2682,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5470000,2040
+Kolhapur,Nagala Park,Row House,948,2 BHK,2,1-3 years,Unfurnished,1 Covered,5145000,5427
+Kolhapur,Ruikar Colony,Residential Plot,1736,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5245000,3021
+Kolhapur,Shahupuri,Commercial Space,489,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,5120000,10470
+Kolhapur,New Shahupuri,Bungalow / Villa,2893,3 BHK,3,5-10 years,Semi-Furnished,2 Covered,16770000,5797
+Satara,Sadar Bazar,Row House,1107,2 BHK,2,5-10 years,Fully Furnished,1 Covered,4700000,4246
+Kolhapur,Kasba Bawada,Flat / Apartment,1496,3 BHK,3,10+ years,Semi-Furnished,1 Covered,5345000,3573
+Kolhapur,Shahupuri,Row House,1112,2 BHK,2,5-10 years,Unfurnished,1 Covered,6940000,6241
+Kolhapur,Kalamba,Flat / Apartment,1107,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,3700000,3342
+Kolhapur,Tarabai Park,Row House,555,1 BHK,1,3-5 years,Unfurnished,Open Parking,3670000,6613
+Satara,Sadar Bazar,Residential Plot,1221,Plot,0,New (0-1 yrs),Unfurnished,Roadside,2975000,2437
+Kolhapur,Shahupuri,Residential Plot,3361,Plot,0,New (0-1 yrs),Unfurnished,Roadside,14145000,4209
+Kolhapur,Kasba Bawada,Flat / Apartment,581,1 BHK,1,10+ years,Semi-Furnished,Open Parking,1730000,2978
+Kolhapur,Nagala Park,Bungalow / Villa,2396,4 BHK,4,10+ years,Unfurnished,2 Covered,12560000,5242
+Kolhapur,Tarabai Park,Residential Plot,2677,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10035000,3749
+Kolhapur,Rajarampuri,Commercial Space,1362,Commercial,1,5-10 years,Unfurnished,Customer Parking,9115000,6692
+Kolhapur,Tarabai Park,Row House,680,1 BHK,1,10+ years,Unfurnished,Open Parking,3275000,4816
+Kolhapur,Shahupuri,Commercial Space,1380,Commercial,1,1-3 years,Unfurnished,Customer Parking,12820000,9290
+Kolhapur,Kasba Bawada,Bungalow / Villa,1889,3 BHK,3,3-5 years,Unfurnished,2 Covered,8380000,4436
+Satara,Sadar Bazar,Flat / Apartment,1347,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,5270000,3912
+Kolhapur,Ruikar Colony,Commercial Space,1219,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,8420000,6907
+Kolhapur,New Shahupuri,Row House,1386,3 BHK,3,5-10 years,Unfurnished,1 Covered,7105000,5126
+Sangli,Gaonbhag,Flat / Apartment,603,1 BHK,1,3-5 years,Fully Furnished,Open Parking,2575000,4270
+Kolhapur,New Shahupuri,Row House,871,2 BHK,2,3-5 years,Fully Furnished,Open Parking,5395000,6194
+Kolhapur,Tarabai Park,Commercial Space,1144,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,10620000,9283
+Satara,Camp,Bungalow / Villa,1937,3 BHK,3,3-5 years,Fully Furnished,2 Covered,10450000,5395
+Kolhapur,Shahupuri,Commercial Space,1159,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,10455000,9021
+Kolhapur,Kalamba,Row House,1392,3 BHK,3,New (0-1 yrs),Unfurnished,1 Covered,5220000,3750
+Kolhapur,Tarabai Park,Row House,1078,2 BHK,2,10+ years,Unfurnished,Open Parking,6145000,5700
+Kolhapur,Tarabai Park,Bungalow / Villa,3546,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,30225000,8524
+Sangli,Gaonbhag,Flat / Apartment,1527,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,5700000,3733
+Kolhapur,Tarabai Park,Bungalow / Villa,3422,3 BHK,3,5-10 years,Unfurnished,2 Covered,20270000,5923
+Kolhapur,New Shahupuri,Residential Plot,1731,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6285000,3631
+Kolhapur,Kalamba,Commercial Space,1476,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,8050000,5454
+Kolhapur,New Shahupuri,Commercial Space,1792,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,16790000,9369
+Kolhapur,Shahupuri,Commercial Space,1429,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,15295000,10703
+Kolhapur,Ruikar Colony,Bungalow / Villa,2508,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,14350000,5722
+Sangli,Vishrambag,Row House,1523,3 BHK,3,10+ years,Unfurnished,1 Covered,6205000,4074
+Kolhapur,Ruikar Colony,Residential Plot,1368,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3525000,2577
+Sangli,Vishrambag,Residential Plot,2906,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8515000,2930
+Kolhapur,Kasba Bawada,Row House,975,2 BHK,2,5-10 years,Fully Furnished,Open Parking,4255000,4364
+Kolhapur,New Shahupuri,Commercial Space,1391,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,12020000,8641
+Kolhapur,Ruikar Colony,Row House,916,2 BHK,2,10+ years,Semi-Furnished,1 Covered,3795000,4143
+Kolhapur,New Shahupuri,Bungalow / Villa,2088,3 BHK,3,3-5 years,Unfurnished,2 Covered,12870000,6164
+Kolhapur,Shahupuri,Row House,1619,3 BHK,3,1-3 years,Semi-Furnished,1 Covered,13440000,8301
+Kolhapur,Kasba Bawada,Commercial Space,447,Commercial,1,5-10 years,Unfurnished,Customer Parking,2495000,5582
+Kolhapur,Ruikar Colony,Flat / Apartment,592,1 BHK,1,10+ years,Semi-Furnished,Open Parking,2225000,3758
+Satara,Camp,Row House,1437,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,6340000,4412
+Kolhapur,Ruikar Colony,Residential Plot,2382,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6360000,2670
+Kolhapur,Kasba Bawada,Residential Plot,1686,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4145000,2458
+Kolhapur,Ruikar Colony,Residential Plot,2697,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8270000,3066
+Kolhapur,Kalamba,Residential Plot,1364,Plot,0,New (0-1 yrs),Unfurnished,Roadside,2735000,2005
+Satara,Sadar Bazar,Bungalow / Villa,3041,5+ BHK,5,3-5 years,Unfurnished,2 Covered,13805000,4540
+Kolhapur,Kasba Bawada,Residential Plot,2577,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6940000,2693
+Kolhapur,Kasba Bawada,Commercial Space,434,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,2840000,6544
+Kolhapur,Kasba Bawada,Flat / Apartment,1492,3 BHK,3,10+ years,Semi-Furnished,1 Covered,4595000,3080
+Kolhapur,Kalamba,Bungalow / Villa,3482,5+ BHK,5,New (0-1 yrs),Unfurnished,2 Covered,16910000,4856
+Kolhapur,Rajarampuri,Commercial Space,1042,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,8750000,8397
+Kolhapur,New Shahupuri,Flat / Apartment,1320,3 BHK,3,1-3 years,Fully Furnished,Open Parking,8095000,6133
+Kolhapur,Shahupuri,Commercial Space,1491,Commercial,1,10+ years,Semi-Furnished,Customer Parking,13580000,9108
+Sangli,Gaonbhag,Bungalow / Villa,3760,3 BHK,3,10+ years,Semi-Furnished,2 Covered,14880000,3957
+Sangli,Gaonbhag,Bungalow / Villa,3213,5+ BHK,5,3-5 years,Semi-Furnished,2 Covered,15735000,4897
+Sangli,Gaonbhag,Flat / Apartment,1596,3 BHK,3,5-10 years,Fully Furnished,Open Parking,6395000,4007
+Sangli,Vishrambag,Row House,1290,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,5730000,4442
+Sangli,Gaonbhag,Bungalow / Villa,2023,5+ BHK,5,10+ years,Fully Furnished,2 Covered,8495000,4199
+Pune,Baner,Flat / Apartment,625,1 BHK,1,5-10 years,Semi-Furnished,1 Covered,5680000,9088
+Kolhapur,Shahupuri,Commercial Space,1737,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,16575000,9542
+Kolhapur,Kasba Bawada,Flat / Apartment,666,1 BHK,1,10+ years,Unfurnished,1 Covered,1935000,2905
+Kolhapur,Kalamba,Commercial Space,781,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,4215000,5397
+Kolhapur,Ruikar Colony,Row House,1128,2 BHK,2,5-10 years,Fully Furnished,1 Covered,5865000,5199
+Kolhapur,Tarabai Park,Row House,637,1 BHK,1,3-5 years,Fully Furnished,1 Covered,4320000,6782
+Pune,Baner,Residential Plot,2860,Plot,0,New (0-1 yrs),Unfurnished,Roadside,16620000,5811
+Kolhapur,Tarabai Park,Bungalow / Villa,2087,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,14675000,7032
+Kolhapur,Kasba Bawada,Row House,1148,2 BHK,2,10+ years,Fully Furnished,1 Covered,4550000,3963
+Kolhapur,Tarabai Park,Commercial Space,1028,Commercial,1,5-10 years,Unfurnished,Customer Parking,8865000,8624
+Sangli,Vishrambag,Row House,963,2 BHK,2,1-3 years,Unfurnished,Open Parking,4110000,4268
+Sangli,Gaonbhag,Residential Plot,3128,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8370000,2676
+Pune,Kothrud,Residential Plot,3029,Plot,0,New (0-1 yrs),Unfurnished,Roadside,19305000,6373
+Kolhapur,Tarabai Park,Flat / Apartment,1508,3 BHK,3,10+ years,Unfurnished,1 Covered,6675000,4426
+Kolhapur,Tarabai Park,Bungalow / Villa,3268,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,28485000,8716
+Satara,Camp,Residential Plot,2901,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7845000,2704
+Kolhapur,Kasba Bawada,Flat / Apartment,980,2 BHK,2,1-3 years,Unfurnished,1 Covered,3335000,3403
+Kolhapur,Tarabai Park,Commercial Space,464,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,4050000,8728
+Satara,Sadar Bazar,Commercial Space,1318,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,6940000,5266
+Pune,Wakad,Flat / Apartment,657,1 BHK,1,10+ years,Semi-Furnished,1 Covered,4510000,6865
+Sangli,Gaonbhag,Residential Plot,2937,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7590000,2584
+Kolhapur,New Shahupuri,Row House,590,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,3590000,6085
+Kolhapur,Nagala Park,Bungalow / Villa,1937,3 BHK,3,New (0-1 yrs),Fully Furnished,2 Covered,15665000,8087
+Kolhapur,Nagala Park,Flat / Apartment,1074,2 BHK,2,10+ years,Unfurnished,1 Covered,5100000,4749
+Kolhapur,Kasba Bawada,Bungalow / Villa,3470,5+ BHK,5,3-5 years,Fully Furnished,2 Covered,19390000,5588
+Sangli,Vishrambag,Row House,653,1 BHK,1,5-10 years,Unfurnished,Open Parking,2510000,3844
+Pune,Hinjewadi,Residential Plot,3230,Plot,0,New (0-1 yrs),Unfurnished,Roadside,14960000,4632
+Satara,Sadar Bazar,Commercial Space,1236,Commercial,1,3-5 years,Unfurnished,Customer Parking,6425000,5198
+Kolhapur,Nagala Park,Bungalow / Villa,2415,5+ BHK,5,5-10 years,Unfurnished,2 Covered,13425000,5559
+Pune,Hinjewadi,Bungalow / Villa,2322,3 BHK,3,New (0-1 yrs),Semi-Furnished,2 Covered,24900000,10724
+Kolhapur,Nagala Park,Flat / Apartment,1043,2 BHK,2,10+ years,Fully Furnished,1 Covered,5540000,5312
+Pune,Hinjewadi,Bungalow / Villa,3580,4 BHK,4,New (0-1 yrs),Semi-Furnished,2 Covered,36165000,10102
+Kolhapur,New Shahupuri,Bungalow / Villa,3224,5+ BHK,5,1-3 years,Fully Furnished,2 Covered,24290000,7534
+Kolhapur,Kasba Bawada,Commercial Space,1354,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,8115000,5993
+Satara,Camp,Commercial Space,1055,Commercial,1,3-5 years,Unfurnished,Customer Parking,6180000,5858
+Kolhapur,Nagala Park,Bungalow / Villa,1833,4 BHK,4,10+ years,Fully Furnished,2 Covered,12160000,6634
+Kolhapur,Nagala Park,Row House,617,1 BHK,1,1-3 years,Fully Furnished,Open Parking,4405000,7139
+Sangli,Gaonbhag,Commercial Space,1343,Commercial,1,3-5 years,Unfurnished,Customer Parking,7015000,5223
+Kolhapur,Shahupuri,Residential Plot,1440,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6210000,4312
+Kolhapur,Rajarampuri,Commercial Space,681,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,5575000,8186
+Kolhapur,New Shahupuri,Row House,678,1 BHK,1,10+ years,Fully Furnished,Open Parking,3835000,5656
+Kolhapur,Kalamba,Flat / Apartment,655,1 BHK,1,3-5 years,Fully Furnished,Open Parking,2240000,3420
+Satara,Camp,Flat / Apartment,654,1 BHK,1,1-3 years,Unfurnished,1 Covered,2600000,3976
+Kolhapur,Kalamba,Flat / Apartment,1057,2 BHK,2,10+ years,Semi-Furnished,1 Covered,3025000,2862
+Kolhapur,Rajarampuri,Flat / Apartment,1044,2 BHK,2,10+ years,Semi-Furnished,Open Parking,4155000,3980
+Kolhapur,New Shahupuri,Commercial Space,1720,Commercial,1,10+ years,Semi-Furnished,Customer Parking,11895000,6916
+Pune,Baner,Residential Plot,3147,Plot,0,New (0-1 yrs),Unfurnished,Roadside,16960000,5389
+Kolhapur,Kasba Bawada,Residential Plot,1334,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3315000,2485
+Kolhapur,Nagala Park,Residential Plot,1790,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6945000,3880
+Kolhapur,Kasba Bawada,Bungalow / Villa,2954,3 BHK,3,5-10 years,Fully Furnished,2 Covered,16260000,5504
+Kolhapur,Shahupuri,Flat / Apartment,1631,3 BHK,3,New (0-1 yrs),Semi-Furnished,1 Covered,11605000,7115
+Kolhapur,Kalamba,Row House,589,1 BHK,1,5-10 years,Semi-Furnished,1 Covered,2195000,3727
+Kolhapur,Shahupuri,Residential Plot,2756,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10945000,3971
+Kolhapur,Nagala Park,Flat / Apartment,588,1 BHK,1,5-10 years,Unfurnished,1 Covered,2940000,5000
+Kolhapur,Tarabai Park,Flat / Apartment,1077,2 BHK,2,3-5 years,Semi-Furnished,1 Covered,5875000,5455
+Kolhapur,Kalamba,Flat / Apartment,542,1 BHK,1,10+ years,Semi-Furnished,1 Covered,1670000,3081
+Kolhapur,Kalamba,Commercial Space,573,Commercial,1,10+ years,Unfurnished,Customer Parking,2615000,4564
+Kolhapur,Shahupuri,Row House,987,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,7050000,7143
+Kolhapur,New Shahupuri,Flat / Apartment,978,2 BHK,2,5-10 years,Unfurnished,1 Covered,4325000,4422
+Kolhapur,Kalamba,Row House,1444,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,5615000,3889
+Pune,Wakad,Row House,1605,3 BHK,3,5-10 years,Unfurnished,Open Parking,12455000,7760
+Sangli,Gaonbhag,Residential Plot,2192,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5360000,2445
+Satara,Sadar Bazar,Flat / Apartment,1352,3 BHK,3,10+ years,Fully Furnished,1 Covered,4805000,3554
+Kolhapur,New Shahupuri,Bungalow / Villa,2697,4 BHK,4,New (0-1 yrs),Fully Furnished,2 Covered,20765000,7699
+Kolhapur,Kasba Bawada,Bungalow / Villa,2317,5+ BHK,5,5-10 years,Unfurnished,2 Covered,9480000,4091
+Satara,Sadar Bazar,Residential Plot,3275,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8560000,2614
+Kolhapur,Ruikar Colony,Residential Plot,1548,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4300000,2778
+Sangli,Vishrambag,Residential Plot,1381,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4105000,2972
+Satara,Sadar Bazar,Commercial Space,616,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,3415000,5544
+Pune,Hinjewadi,Row House,1087,2 BHK,2,10+ years,Fully Furnished,1 Covered,8760000,8059
+Kolhapur,Kasba Bawada,Commercial Space,575,Commercial,1,1-3 years,Unfurnished,Customer Parking,3375000,5870
+Kolhapur,Nagala Park,Residential Plot,3178,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11135000,3504
+Kolhapur,New Shahupuri,Row House,596,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,3470000,5822
+Pune,Baner,Residential Plot,1914,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11120000,5810
+Kolhapur,New Shahupuri,Bungalow / Villa,3433,4 BHK,4,1-3 years,Fully Furnished,2 Covered,24240000,7061
+Kolhapur,Rajarampuri,Residential Plot,2008,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6570000,3272
+Kolhapur,Nagala Park,Bungalow / Villa,2370,5+ BHK,5,10+ years,Unfurnished,2 Covered,12360000,5215
+Kolhapur,Ruikar Colony,Row House,637,1 BHK,1,3-5 years,Unfurnished,Open Parking,3160000,4961
+Kolhapur,Kalamba,Residential Plot,2807,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5900000,2102
+Pune,Wakad,Residential Plot,1547,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7535000,4871
+Kolhapur,Tarabai Park,Bungalow / Villa,2564,5+ BHK,5,10+ years,Unfurnished,2 Covered,14885000,5805
+Kolhapur,Kalamba,Commercial Space,780,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3590000,4603
+Kolhapur,Shahupuri,Bungalow / Villa,2444,4 BHK,4,New (0-1 yrs),Fully Furnished,2 Covered,24185000,9896
+Kolhapur,Nagala Park,Commercial Space,1550,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,13400000,8645
+Satara,Sadar Bazar,Bungalow / Villa,1969,5+ BHK,5,1-3 years,Unfurnished,2 Covered,8120000,4124
+Kolhapur,Kasba Bawada,Bungalow / Villa,3398,4 BHK,4,5-10 years,Fully Furnished,2 Covered,17575000,5172
+Kolhapur,Kasba Bawada,Residential Plot,2702,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7340000,2717
+Kolhapur,New Shahupuri,Residential Plot,2095,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6890000,3289
+Pune,Wakad,Flat / Apartment,984,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,8250000,8384
+Kolhapur,Ruikar Colony,Residential Plot,2953,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8220000,2784
+Pune,Kothrud,Residential Plot,2636,Plot,0,New (0-1 yrs),Unfurnished,Roadside,16255000,6167
+Kolhapur,Ruikar Colony,Row House,1143,2 BHK,2,10+ years,Semi-Furnished,1 Covered,4800000,4199
+Kolhapur,Kasba Bawada,Bungalow / Villa,3236,3 BHK,3,1-3 years,Unfurnished,2 Covered,15360000,4747
+Satara,Sadar Bazar,Bungalow / Villa,2982,5+ BHK,5,5-10 years,Semi-Furnished,2 Covered,12585000,4220
+Kolhapur,Tarabai Park,Commercial Space,1455,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,14420000,9911
+Kolhapur,Rajarampuri,Flat / Apartment,1484,3 BHK,3,3-5 years,Fully Furnished,1 Covered,8075000,5441
+Pune,Hinjewadi,Row House,995,2 BHK,2,10+ years,Semi-Furnished,1 Covered,7615000,7653
+Kolhapur,Rajarampuri,Flat / Apartment,1485,3 BHK,3,New (0-1 yrs),Unfurnished,1 Covered,7380000,4970
+Satara,Camp,Bungalow / Villa,3606,5+ BHK,5,1-3 years,Semi-Furnished,2 Covered,17950000,4978
+Kolhapur,Tarabai Park,Row House,1582,3 BHK,3,New (0-1 yrs),Unfurnished,Open Parking,10720000,6776
+Pune,Hinjewadi,Flat / Apartment,1298,3 BHK,3,1-3 years,Unfurnished,Open Parking,8400000,6471
+Kolhapur,New Shahupuri,Flat / Apartment,607,1 BHK,1,5-10 years,Unfurnished,1 Covered,2685000,4423
+Kolhapur,Tarabai Park,Flat / Apartment,1038,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,6990000,6734
+Pune,Kothrud,Residential Plot,1234,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7970000,6459
+Kolhapur,Nagala Park,Bungalow / Villa,3683,4 BHK,4,5-10 years,Fully Furnished,2 Covered,27030000,7339
+Pune,Kothrud,Residential Plot,2772,Plot,0,New (0-1 yrs),Unfurnished,Roadside,17340000,6255
+Kolhapur,Shahupuri,Bungalow / Villa,2367,5+ BHK,5,1-3 years,Unfurnished,2 Covered,19955000,8431
+Sangli,Vishrambag,Row House,652,1 BHK,1,10+ years,Fully Furnished,1 Covered,2805000,4302
+Kolhapur,Nagala Park,Commercial Space,1190,Commercial,1,1-3 years,Unfurnished,Customer Parking,10295000,8651
+Kolhapur,Rajarampuri,Row House,917,2 BHK,2,10+ years,Semi-Furnished,Open Parking,4345000,4738
+Kolhapur,New Shahupuri,Flat / Apartment,670,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,3230000,4821
+Kolhapur,Kalamba,Residential Plot,2373,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5790000,2440
+Kolhapur,Kalamba,Flat / Apartment,1524,3 BHK,3,10+ years,Fully Furnished,1 Covered,4690000,3077
+Kolhapur,Nagala Park,Bungalow / Villa,2898,4 BHK,4,10+ years,Semi-Furnished,2 Covered,18090000,6242
+Kolhapur,Tarabai Park,Row House,1473,3 BHK,3,1-3 years,Fully Furnished,1 Covered,10295000,6989
+Kolhapur,New Shahupuri,Residential Plot,1425,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4790000,3361
+Pune,Kothrud,Flat / Apartment,1320,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,15290000,11583
+Kolhapur,Kasba Bawada,Bungalow / Villa,2561,3 BHK,3,3-5 years,Fully Furnished,2 Covered,12815000,5004
+Kolhapur,Kalamba,Row House,1282,3 BHK,3,10+ years,Semi-Furnished,1 Covered,4510000,3518
+Kolhapur,New Shahupuri,Residential Plot,1883,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6150000,3266
+Kolhapur,Nagala Park,Residential Plot,1210,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4115000,3401
+Kolhapur,Rajarampuri,Commercial Space,1145,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,9315000,8135
+Satara,Camp,Row House,626,1 BHK,1,3-5 years,Fully Furnished,Open Parking,2850000,4553
+Kolhapur,Rajarampuri,Bungalow / Villa,2257,5+ BHK,5,5-10 years,Unfurnished,2 Covered,11605000,5142
+Sangli,Gaonbhag,Flat / Apartment,1483,3 BHK,3,3-5 years,Unfurnished,1 Covered,5185000,3496
+Kolhapur,Nagala Park,Commercial Space,1154,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,11520000,9983
+Pune,Baner,Flat / Apartment,862,2 BHK,2,10+ years,Unfurnished,Open Parking,6570000,7622
+Sangli,Vishrambag,Commercial Space,1029,Commercial,1,1-3 years,Unfurnished,Customer Parking,7185000,6983
+Kolhapur,Rajarampuri,Bungalow / Villa,3257,4 BHK,4,New (0-1 yrs),Unfurnished,2 Covered,20035000,6151
+Kolhapur,Ruikar Colony,Commercial Space,573,Commercial,1,10+ years,Unfurnished,Customer Parking,3090000,5393
+Kolhapur,Rajarampuri,Commercial Space,1756,Commercial,1,1-3 years,Unfurnished,Customer Parking,12815000,7298
+Kolhapur,Kalamba,Row House,1081,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,4125000,3816
+Kolhapur,Shahupuri,Flat / Apartment,635,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,3860000,6079
+Pune,Hinjewadi,Row House,985,2 BHK,2,New (0-1 yrs),Unfurnished,1 Covered,8380000,8508
+Kolhapur,Nagala Park,Row House,543,1 BHK,1,1-3 years,Fully Furnished,Open Parking,3725000,6860
+Sangli,Vishrambag,Flat / Apartment,1081,2 BHK,2,10+ years,Fully Furnished,1 Covered,3900000,3608
+Pune,Kothrud,Flat / Apartment,576,1 BHK,1,1-3 years,Unfurnished,Open Parking,5245000,9106
+Kolhapur,Kasba Bawada,Flat / Apartment,536,1 BHK,1,5-10 years,Unfurnished,1 Covered,1730000,3228
+Sangli,Vishrambag,Flat / Apartment,875,2 BHK,2,10+ years,Unfurnished,Open Parking,2930000,3349
+Kolhapur,Kalamba,Bungalow / Villa,2524,3 BHK,3,3-5 years,Unfurnished,2 Covered,10010000,3966
+Kolhapur,Nagala Park,Row House,1060,2 BHK,2,5-10 years,Fully Furnished,1 Covered,6055000,5712
+Kolhapur,Nagala Park,Residential Plot,2220,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8540000,3847
+Kolhapur,Rajarampuri,Commercial Space,1135,Commercial,1,10+ years,Semi-Furnished,Customer Parking,8320000,7330
+Sangli,Gaonbhag,Row House,526,1 BHK,1,10+ years,Semi-Furnished,1 Covered,1820000,3460
+Kolhapur,New Shahupuri,Residential Plot,2664,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9730000,3652
+Kolhapur,Shahupuri,Flat / Apartment,581,1 BHK,1,10+ years,Semi-Furnished,1 Covered,3140000,5404
+Satara,Sadar Bazar,Bungalow / Villa,2160,3 BHK,3,3-5 years,Fully Furnished,2 Covered,11360000,5259
+Kolhapur,Rajarampuri,Row House,1538,3 BHK,3,10+ years,Unfurnished,1 Covered,6905000,4490
+Kolhapur,Rajarampuri,Flat / Apartment,579,1 BHK,1,1-3 years,Fully Furnished,1 Covered,3295000,5691
+Kolhapur,Nagala Park,Bungalow / Villa,2497,5+ BHK,5,3-5 years,Unfurnished,2 Covered,14150000,5667
+Kolhapur,Shahupuri,Flat / Apartment,1436,3 BHK,3,3-5 years,Unfurnished,Open Parking,9025000,6285
+Kolhapur,Shahupuri,Bungalow / Villa,3299,4 BHK,4,5-10 years,Fully Furnished,2 Covered,26275000,7965
+Sangli,Vishrambag,Residential Plot,1918,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5165000,2693
+Pune,Baner,Flat / Apartment,1543,3 BHK,3,10+ years,Semi-Furnished,1 Covered,11240000,7285
+Pune,Kothrud,Commercial Space,688,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10650000,15480
+Kolhapur,Tarabai Park,Row House,855,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,5990000,7006
+Kolhapur,Tarabai Park,Flat / Apartment,618,1 BHK,1,5-10 years,Semi-Furnished,1 Covered,3700000,5987
+Sangli,Gaonbhag,Flat / Apartment,1145,2 BHK,2,1-3 years,Fully Furnished,1 Covered,4880000,4262
+Sangli,Vishrambag,Row House,903,2 BHK,2,3-5 years,Unfurnished,1 Covered,3825000,4236
+Kolhapur,Tarabai Park,Row House,1564,3 BHK,3,New (0-1 yrs),Semi-Furnished,Open Parking,12440000,7954
+Kolhapur,Kalamba,Bungalow / Villa,1909,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,8275000,4335
+Kolhapur,Kasba Bawada,Row House,971,2 BHK,2,New (0-1 yrs),Unfurnished,Open Parking,4485000,4619
+Kolhapur,Rajarampuri,Row House,629,1 BHK,1,3-5 years,Unfurnished,Open Parking,2985000,4746
+Kolhapur,Kasba Bawada,Flat / Apartment,909,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,3545000,3900
+Kolhapur,Kalamba,Bungalow / Villa,2559,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,11625000,4543
+Kolhapur,Kasba Bawada,Bungalow / Villa,3514,4 BHK,4,New (0-1 yrs),Fully Furnished,2 Covered,19170000,5455
+Kolhapur,Ruikar Colony,Residential Plot,2895,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9205000,3180
+Kolhapur,Kalamba,Residential Plot,2914,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7135000,2449
+Pune,Hinjewadi,Row House,621,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,5900000,9501
+Kolhapur,Shahupuri,Bungalow / Villa,3455,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,27885000,8071
+Pune,Baner,Residential Plot,2256,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13185000,5844
+Kolhapur,Tarabai Park,Commercial Space,1539,Commercial,1,10+ years,Semi-Furnished,Customer Parking,12685000,8242
+Kolhapur,Rajarampuri,Residential Plot,3340,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11525000,3451
+Kolhapur,Shahupuri,Residential Plot,1610,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6330000,3932
+Kolhapur,Kasba Bawada,Residential Plot,2608,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6550000,2512
+Satara,Camp,Bungalow / Villa,2364,4 BHK,4,10+ years,Unfurnished,2 Covered,9205000,3894
+Sangli,Vishrambag,Flat / Apartment,1493,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,6390000,4280
+Kolhapur,Kasba Bawada,Commercial Space,601,Commercial,1,1-3 years,Unfurnished,Customer Parking,3670000,6106
+Kolhapur,Ruikar Colony,Row House,1463,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,8460000,5783
+Satara,Sadar Bazar,Flat / Apartment,1331,3 BHK,3,3-5 years,Unfurnished,Open Parking,4380000,3291
+Kolhapur,Rajarampuri,Bungalow / Villa,2194,3 BHK,3,1-3 years,Unfurnished,2 Covered,11995000,5467
+Pune,Wakad,Row House,1108,2 BHK,2,New (0-1 yrs),Semi-Furnished,1 Covered,10420000,9404
+Kolhapur,Shahupuri,Commercial Space,1601,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,16180000,10106
+Kolhapur,Tarabai Park,Row House,618,1 BHK,1,1-3 years,Unfurnished,1 Covered,4160000,6731
+Kolhapur,Nagala Park,Row House,1459,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,10890000,7464
+Kolhapur,Rajarampuri,Bungalow / Villa,2316,5+ BHK,5,3-5 years,Semi-Furnished,2 Covered,14865000,6418
+Satara,Sadar Bazar,Bungalow / Villa,2755,4 BHK,4,10+ years,Fully Furnished,2 Covered,12340000,4479
+Kolhapur,Rajarampuri,Residential Plot,2732,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9185000,3362
+Kolhapur,Kasba Bawada,Flat / Apartment,882,2 BHK,2,3-5 years,Semi-Furnished,Open Parking,3290000,3730
+Sangli,Vishrambag,Bungalow / Villa,2859,3 BHK,3,10+ years,Unfurnished,2 Covered,12150000,4250
+Kolhapur,New Shahupuri,Row House,1064,2 BHK,2,5-10 years,Semi-Furnished,1 Covered,6140000,5771
+Kolhapur,Nagala Park,Row House,1615,3 BHK,3,10+ years,Unfurnished,Open Parking,8130000,5034
+Kolhapur,Shahupuri,Residential Plot,1941,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7830000,4034
+Kolhapur,Kasba Bawada,Residential Plot,1949,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5515000,2830
+Pune,Wakad,Bungalow / Villa,3324,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,33065000,9947
+Kolhapur,Tarabai Park,Commercial Space,509,Commercial,1,5-10 years,Unfurnished,Customer Parking,4430000,8703
+Kolhapur,Kalamba,Residential Plot,2422,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5440000,2246
+Pune,Baner,Row House,1141,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,11460000,10044
+Kolhapur,Shahupuri,Row House,1279,3 BHK,3,5-10 years,Unfurnished,Open Parking,7915000,6188
+Kolhapur,Shahupuri,Commercial Space,580,Commercial,1,10+ years,Unfurnished,Customer Parking,4985000,8595
+Kolhapur,New Shahupuri,Commercial Space,409,Commercial,1,10+ years,Unfurnished,Customer Parking,2635000,6443
+Sangli,Vishrambag,Flat / Apartment,1252,3 BHK,3,1-3 years,Fully Furnished,1 Covered,5780000,4617
+Kolhapur,Kasba Bawada,Bungalow / Villa,1933,3 BHK,3,3-5 years,Semi-Furnished,2 Covered,9820000,5080
+Kolhapur,Ruikar Colony,Commercial Space,674,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,4595000,6818
+Kolhapur,Kalamba,Flat / Apartment,577,1 BHK,1,1-3 years,Fully Furnished,1 Covered,2075000,3596
+Kolhapur,Ruikar Colony,Flat / Apartment,980,2 BHK,2,10+ years,Fully Furnished,1 Covered,4415000,4505
+Kolhapur,Rajarampuri,Flat / Apartment,1077,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,5955000,5529
+Kolhapur,Rajarampuri,Row House,901,2 BHK,2,10+ years,Fully Furnished,Open Parking,4870000,5405
+Kolhapur,Tarabai Park,Residential Plot,1682,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6135000,3647
+Kolhapur,Nagala Park,Residential Plot,2018,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7525000,3729
+Kolhapur,Nagala Park,Row House,1459,3 BHK,3,1-3 years,Semi-Furnished,1 Covered,9550000,6546
+Kolhapur,New Shahupuri,Row House,520,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,3175000,6106
+Kolhapur,Tarabai Park,Residential Plot,1507,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6230000,4134
+Pune,Hinjewadi,Row House,1087,2 BHK,2,New (0-1 yrs),Unfurnished,1 Covered,8570000,7884
+Kolhapur,Ruikar Colony,Commercial Space,637,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,4275000,6711
+Pune,Wakad,Row House,987,2 BHK,2,New (0-1 yrs),Fully Furnished,Open Parking,10105000,10238
+Kolhapur,New Shahupuri,Row House,1094,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,6385000,5836
+Kolhapur,Shahupuri,Flat / Apartment,1097,2 BHK,2,5-10 years,Fully Furnished,1 Covered,7485000,6823
+Kolhapur,Shahupuri,Commercial Space,1399,Commercial,1,5-10 years,Unfurnished,Customer Parking,12580000,8992
+Kolhapur,Ruikar Colony,Flat / Apartment,1597,3 BHK,3,10+ years,Fully Furnished,1 Covered,7250000,4540
+Kolhapur,Tarabai Park,Commercial Space,1755,Commercial,1,5-10 years,Unfurnished,Customer Parking,14460000,8239
+Kolhapur,Shahupuri,Residential Plot,1423,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5450000,3830
+Kolhapur,New Shahupuri,Commercial Space,738,Commercial,1,5-10 years,Unfurnished,Customer Parking,5135000,6958
+Kolhapur,Nagala Park,Residential Plot,2750,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10000000,3636
+Kolhapur,New Shahupuri,Residential Plot,3035,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9890000,3259
+Kolhapur,Tarabai Park,Commercial Space,1738,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,16335000,9399
+Kolhapur,Rajarampuri,Flat / Apartment,1566,3 BHK,3,3-5 years,Fully Furnished,1 Covered,8920000,5696
+Sangli,Vishrambag,Bungalow / Villa,3529,4 BHK,4,10+ years,Semi-Furnished,2 Covered,17030000,4826
+Sangli,Gaonbhag,Flat / Apartment,576,1 BHK,1,3-5 years,Unfurnished,Open Parking,2010000,3490
+Kolhapur,Tarabai Park,Flat / Apartment,646,1 BHK,1,5-10 years,Unfurnished,1 Covered,3260000,5046
+Kolhapur,Kalamba,Bungalow / Villa,2736,3 BHK,3,3-5 years,Fully Furnished,2 Covered,12300000,4496
+Kolhapur,Tarabai Park,Commercial Space,1336,Commercial,1,5-10 years,Unfurnished,Customer Parking,10225000,7653
+Kolhapur,Kalamba,Residential Plot,3178,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7780000,2448
+Pune,Baner,Flat / Apartment,1014,2 BHK,2,5-10 years,Fully Furnished,Open Parking,9875000,9739
+Sangli,Gaonbhag,Row House,1081,2 BHK,2,1-3 years,Unfurnished,Open Parking,4575000,4232
+Sangli,Vishrambag,Bungalow / Villa,2229,5+ BHK,5,3-5 years,Fully Furnished,2 Covered,12970000,5819
+Kolhapur,Shahupuri,Residential Plot,3422,Plot,0,New (0-1 yrs),Unfurnished,Roadside,14640000,4278
+Satara,Sadar Bazar,Residential Plot,2371,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6125000,2583
+Kolhapur,Rajarampuri,Commercial Space,697,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,5185000,7439
+Sangli,Gaonbhag,Bungalow / Villa,3519,3 BHK,3,3-5 years,Fully Furnished,2 Covered,17775000,5051
+Kolhapur,New Shahupuri,Flat / Apartment,1595,3 BHK,3,10+ years,Fully Furnished,1 Covered,8290000,5197
+Kolhapur,Kasba Bawada,Flat / Apartment,1048,2 BHK,2,3-5 years,Semi-Furnished,1 Covered,3770000,3597
+Kolhapur,New Shahupuri,Bungalow / Villa,3666,5+ BHK,5,3-5 years,Fully Furnished,2 Covered,27720000,7561
+Pune,Baner,Row House,940,2 BHK,2,New (0-1 yrs),Fully Furnished,1 Covered,10510000,11181
+Kolhapur,Rajarampuri,Commercial Space,971,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,7655000,7884
+Kolhapur,Ruikar Colony,Commercial Space,717,Commercial,1,1-3 years,Unfurnished,Customer Parking,4900000,6834
+Sangli,Gaonbhag,Residential Plot,3453,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8310000,2407
+Pune,Baner,Residential Plot,1479,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8500000,5747
+Kolhapur,Kalamba,Flat / Apartment,963,2 BHK,2,3-5 years,Unfurnished,Open Parking,3090000,3209
+Satara,Camp,Flat / Apartment,1427,3 BHK,3,1-3 years,Semi-Furnished,1 Covered,5590000,3917
+Kolhapur,Tarabai Park,Commercial Space,925,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10345000,11184
+Satara,Sadar Bazar,Flat / Apartment,948,2 BHK,2,10+ years,Semi-Furnished,1 Covered,3075000,3244
+Kolhapur,Tarabai Park,Bungalow / Villa,3172,5+ BHK,5,5-10 years,Unfurnished,2 Covered,21210000,6687
+Kolhapur,Kalamba,Flat / Apartment,1601,3 BHK,3,New (0-1 yrs),Unfurnished,Open Parking,5395000,3370
+Kolhapur,Shahupuri,Row House,1286,3 BHK,3,1-3 years,Fully Furnished,Open Parking,10655000,8285
+Kolhapur,Kalamba,Row House,619,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,2655000,4289
+Kolhapur,Tarabai Park,Row House,1304,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,8645000,6630
+Kolhapur,Kalamba,Flat / Apartment,930,2 BHK,2,1-3 years,Fully Furnished,1 Covered,3805000,4091
+Sangli,Vishrambag,Row House,1623,3 BHK,3,3-5 years,Fully Furnished,1 Covered,8870000,5465
+Kolhapur,Rajarampuri,Flat / Apartment,1555,3 BHK,3,10+ years,Semi-Furnished,1 Covered,6320000,4064
+Sangli,Vishrambag,Commercial Space,1722,Commercial,1,1-3 years,Unfurnished,Customer Parking,10385000,6031
+Pune,Kothrud,Bungalow / Villa,3174,5+ BHK,5,10+ years,Unfurnished,2 Covered,30240000,9527
+Kolhapur,Tarabai Park,Row House,570,1 BHK,1,10+ years,Fully Furnished,Open Parking,3775000,6623
+Kolhapur,Nagala Park,Flat / Apartment,885,2 BHK,2,3-5 years,Unfurnished,Open Parking,4445000,5023
+Pune,Wakad,Row House,936,2 BHK,2,3-5 years,Unfurnished,1 Covered,7675000,8200
+Kolhapur,Kasba Bawada,Row House,604,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,2525000,4180
+Kolhapur,Tarabai Park,Bungalow / Villa,3122,5+ BHK,5,3-5 years,Unfurnished,2 Covered,23655000,7577
+Pune,Wakad,Flat / Apartment,1288,3 BHK,3,10+ years,Unfurnished,1 Covered,8770000,6809
+Pune,Kothrud,Residential Plot,2267,Plot,0,New (0-1 yrs),Unfurnished,Roadside,14715000,6491
+Kolhapur,Shahupuri,Row House,964,2 BHK,2,3-5 years,Fully Furnished,1 Covered,7885000,8179
+Kolhapur,Ruikar Colony,Residential Plot,1243,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3765000,3029
+Pune,Baner,Commercial Space,726,Commercial,1,10+ years,Unfurnished,Customer Parking,8595000,11839
+Satara,Sadar Bazar,Flat / Apartment,644,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,2270000,3525
+Sangli,Gaonbhag,Commercial Space,1331,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,7830000,5883
+Sangli,Gaonbhag,Residential Plot,3429,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8800000,2566
+Sangli,Vishrambag,Residential Plot,2230,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6330000,2839
+Kolhapur,Kalamba,Row House,1099,2 BHK,2,10+ years,Semi-Furnished,1 Covered,4005000,3644
+Kolhapur,Nagala Park,Flat / Apartment,1579,3 BHK,3,1-3 years,Semi-Furnished,1 Covered,8375000,5304
+Kolhapur,Tarabai Park,Bungalow / Villa,2649,4 BHK,4,New (0-1 yrs),Fully Furnished,2 Covered,23490000,8867
+Kolhapur,Shahupuri,Commercial Space,445,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,4345000,9764
+Kolhapur,Rajarampuri,Residential Plot,1801,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5225000,2901
+Satara,Camp,Row House,575,1 BHK,1,10+ years,Semi-Furnished,Open Parking,2240000,3896
+Pune,Baner,Residential Plot,3292,Plot,0,New (0-1 yrs),Unfurnished,Roadside,17890000,5434
+Satara,Camp,Bungalow / Villa,2574,4 BHK,4,New (0-1 yrs),Unfurnished,2 Covered,11555000,4489
+Satara,Camp,Residential Plot,1594,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3980000,2497
+Kolhapur,Rajarampuri,Residential Plot,3261,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10915000,3347
+Kolhapur,Shahupuri,Residential Plot,3408,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13260000,3891
+Satara,Sadar Bazar,Row House,655,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,2985000,4557
+Kolhapur,Tarabai Park,Commercial Space,674,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,6245000,9266
+Sangli,Gaonbhag,Row House,521,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,2615000,5019
+Sangli,Gaonbhag,Row House,559,1 BHK,1,10+ years,Semi-Furnished,Open Parking,2065000,3694
+Kolhapur,Ruikar Colony,Residential Plot,2328,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7175000,3082
+Kolhapur,New Shahupuri,Bungalow / Villa,2558,5+ BHK,5,5-10 years,Fully Furnished,2 Covered,16975000,6636
+Kolhapur,Kalamba,Bungalow / Villa,3551,5+ BHK,5,1-3 years,Unfurnished,2 Covered,15810000,4452
+Kolhapur,Nagala Park,Residential Plot,2840,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10670000,3757
+Kolhapur,Rajarampuri,Bungalow / Villa,2596,5+ BHK,5,New (0-1 yrs),Unfurnished,2 Covered,15150000,5836
+Kolhapur,Tarabai Park,Flat / Apartment,963,2 BHK,2,New (0-1 yrs),Semi-Furnished,1 Covered,6460000,6708
+Sangli,Vishrambag,Bungalow / Villa,3111,4 BHK,4,New (0-1 yrs),Semi-Furnished,2 Covered,17435000,5604
+Sangli,Vishrambag,Flat / Apartment,1511,3 BHK,3,1-3 years,Fully Furnished,1 Covered,7380000,4884
+Kolhapur,Rajarampuri,Bungalow / Villa,1977,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,12825000,6487
+Kolhapur,Rajarampuri,Flat / Apartment,660,1 BHK,1,10+ years,Semi-Furnished,Open Parking,2875000,4356
+Kolhapur,Nagala Park,Commercial Space,1227,Commercial,1,3-5 years,Unfurnished,Customer Parking,9405000,7665
+Kolhapur,Tarabai Park,Residential Plot,2405,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9470000,3938
+Sangli,Gaonbhag,Commercial Space,1172,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,7730000,6596
+Kolhapur,New Shahupuri,Residential Plot,1312,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4370000,3331
+Kolhapur,Nagala Park,Bungalow / Villa,3438,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,24065000,7000
+Sangli,Vishrambag,Row House,622,1 BHK,1,3-5 years,Fully Furnished,1 Covered,3415000,5490
+Kolhapur,Ruikar Colony,Bungalow / Villa,3631,5+ BHK,5,1-3 years,Semi-Furnished,2 Covered,23275000,6410
+Satara,Camp,Bungalow / Villa,3306,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,16410000,4964
+Kolhapur,Ruikar Colony,Bungalow / Villa,3395,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,21000000,6186
+Kolhapur,Rajarampuri,Residential Plot,1373,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4445000,3237
+Kolhapur,Kasba Bawada,Commercial Space,774,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,4445000,5743
+Kolhapur,Kalamba,Commercial Space,1507,Commercial,1,10+ years,Unfurnished,Customer Parking,6660000,4419
+Pune,Hinjewadi,Flat / Apartment,1515,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,10450000,6898
+Kolhapur,Tarabai Park,Row House,982,2 BHK,2,10+ years,Unfurnished,Open Parking,4910000,5000
+Sangli,Gaonbhag,Bungalow / Villa,2821,4 BHK,4,5-10 years,Unfurnished,2 Covered,11650000,4130
+Kolhapur,New Shahupuri,Bungalow / Villa,2970,3 BHK,3,1-3 years,Fully Furnished,2 Covered,20725000,6978
+Satara,Sadar Bazar,Bungalow / Villa,2098,5+ BHK,5,5-10 years,Unfurnished,2 Covered,8370000,3990
+Kolhapur,Shahupuri,Residential Plot,3387,Plot,0,New (0-1 yrs),Unfurnished,Roadside,14540000,4293
+Kolhapur,Rajarampuri,Commercial Space,602,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,4690000,7791
+Kolhapur,Tarabai Park,Commercial Space,1085,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,10255000,9452
+Sangli,Gaonbhag,Flat / Apartment,912,2 BHK,2,10+ years,Semi-Furnished,1 Covered,3200000,3509
+Kolhapur,Shahupuri,Row House,1016,2 BHK,2,10+ years,Fully Furnished,Open Parking,7300000,7185
+Kolhapur,Kasba Bawada,Commercial Space,1693,Commercial,1,1-3 years,Unfurnished,Customer Parking,11155000,6589
+Kolhapur,Kalamba,Flat / Apartment,561,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,2065000,3681
+Satara,Sadar Bazar,Commercial Space,1143,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,5860000,5127
+Kolhapur,Nagala Park,Row House,1608,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,10855000,6751
+Kolhapur,New Shahupuri,Residential Plot,1420,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4535000,3194
+Kolhapur,Tarabai Park,Flat / Apartment,929,2 BHK,2,5-10 years,Unfurnished,Open Parking,4530000,4876
+Kolhapur,Shahupuri,Bungalow / Villa,2878,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,24220000,8416
+Kolhapur,New Shahupuri,Commercial Space,1507,Commercial,1,10+ years,Semi-Furnished,Customer Parking,10540000,6994
+Pune,Hinjewadi,Residential Plot,2981,Plot,0,New (0-1 yrs),Unfurnished,Roadside,15395000,5164
+Kolhapur,Ruikar Colony,Commercial Space,1505,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,10740000,7136
+Kolhapur,Shahupuri,Row House,520,1 BHK,1,1-3 years,Fully Furnished,Open Parking,4170000,8019
+Kolhapur,New Shahupuri,Commercial Space,1013,Commercial,1,5-10 years,Unfurnished,Customer Parking,7210000,7117
+Sangli,Vishrambag,Commercial Space,1548,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,9235000,5966
+Satara,Sadar Bazar,Bungalow / Villa,2338,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,11440000,4893
+Sangli,Gaonbhag,Residential Plot,2301,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5670000,2464
+Kolhapur,Shahupuri,Row House,636,1 BHK,1,5-10 years,Fully Furnished,Open Parking,4800000,7547
+Kolhapur,Rajarampuri,Residential Plot,1290,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4110000,3186
+Kolhapur,Shahupuri,Commercial Space,416,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,3910000,9399
+Kolhapur,Kalamba,Row House,1040,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,4200000,4038
+Kolhapur,Kasba Bawada,Commercial Space,546,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,3485000,6383
+Kolhapur,Kalamba,Flat / Apartment,583,1 BHK,1,5-10 years,Semi-Furnished,1 Covered,1705000,2925
+Kolhapur,Nagala Park,Commercial Space,1196,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,10075000,8424
+Kolhapur,Tarabai Park,Row House,1002,2 BHK,2,3-5 years,Unfurnished,1 Covered,6725000,6712
+Pune,Hinjewadi,Row House,562,1 BHK,1,10+ years,Semi-Furnished,1 Covered,4195000,7464
+Kolhapur,Rajarampuri,Residential Plot,3146,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10805000,3435
+Kolhapur,Tarabai Park,Bungalow / Villa,2122,4 BHK,4,10+ years,Unfurnished,2 Covered,12715000,5992
+Kolhapur,Rajarampuri,Row House,1328,3 BHK,3,10+ years,Fully Furnished,1 Covered,6400000,4819
+Kolhapur,Ruikar Colony,Commercial Space,795,Commercial,1,5-10 years,Unfurnished,Customer Parking,4995000,6283
+Kolhapur,Rajarampuri,Commercial Space,1296,Commercial,1,10+ years,Semi-Furnished,Customer Parking,9345000,7211
+Kolhapur,Ruikar Colony,Row House,1489,3 BHK,3,10+ years,Semi-Furnished,1 Covered,5945000,3993
+Kolhapur,Kasba Bawada,Residential Plot,2703,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6715000,2484
+Kolhapur,Kalamba,Bungalow / Villa,3608,3 BHK,3,3-5 years,Fully Furnished,2 Covered,16315000,4522
+Kolhapur,Kalamba,Bungalow / Villa,2873,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,10310000,3589
+Kolhapur,Ruikar Colony,Flat / Apartment,653,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,3120000,4778
+Kolhapur,Tarabai Park,Commercial Space,792,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,7805000,9855
+Kolhapur,New Shahupuri,Residential Plot,2248,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6985000,3107
+Kolhapur,Tarabai Park,Flat / Apartment,645,1 BHK,1,5-10 years,Unfurnished,1 Covered,3300000,5116
+Satara,Sadar Bazar,Flat / Apartment,1386,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,6120000,4416
+Kolhapur,Tarabai Park,Bungalow / Villa,2888,4 BHK,4,1-3 years,Unfurnished,2 Covered,21255000,7360
+Kolhapur,Shahupuri,Residential Plot,3486,Plot,0,New (0-1 yrs),Unfurnished,Roadside,15400000,4418
+Sangli,Gaonbhag,Commercial Space,613,Commercial,1,1-3 years,Unfurnished,Customer Parking,3775000,6158
+Kolhapur,Shahupuri,Residential Plot,3014,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13215000,4385
+Kolhapur,Ruikar Colony,Row House,1070,2 BHK,2,3-5 years,Fully Furnished,1 Covered,6040000,5645
+Kolhapur,Kasba Bawada,Row House,1079,2 BHK,2,New (0-1 yrs),Semi-Furnished,1 Covered,5020000,4652
+Kolhapur,Kasba Bawada,Flat / Apartment,963,2 BHK,2,3-5 years,Unfurnished,1 Covered,3495000,3629
+Kolhapur,Shahupuri,Flat / Apartment,637,1 BHK,1,1-3 years,Semi-Furnished,1 Covered,4175000,6554
+Kolhapur,Nagala Park,Row House,897,2 BHK,2,5-10 years,Fully Furnished,1 Covered,5700000,6355
+Kolhapur,New Shahupuri,Bungalow / Villa,2799,5+ BHK,5,10+ years,Fully Furnished,2 Covered,15910000,5684
+Kolhapur,Kalamba,Flat / Apartment,605,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,1920000,3174
+Kolhapur,Rajarampuri,Commercial Space,510,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3155000,6186
+Kolhapur,Ruikar Colony,Residential Plot,2104,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5575000,2650
+Satara,Sadar Bazar,Residential Plot,3267,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7175000,2196
+Kolhapur,Kalamba,Bungalow / Villa,2070,4 BHK,4,5-10 years,Unfurnished,2 Covered,8585000,4147
+Kolhapur,Kasba Bawada,Flat / Apartment,1106,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,4645000,4200
+Kolhapur,Nagala Park,Residential Plot,3347,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11280000,3370
+Kolhapur,Kalamba,Row House,1544,3 BHK,3,New (0-1 yrs),Unfurnished,Open Parking,6150000,3983
+Kolhapur,Ruikar Colony,Residential Plot,1299,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4050000,3118
+Satara,Camp,Commercial Space,491,Commercial,1,1-3 years,Unfurnished,Customer Parking,2980000,6069
+Kolhapur,Tarabai Park,Flat / Apartment,678,1 BHK,1,3-5 years,Unfurnished,1 Covered,3725000,5494
+Kolhapur,New Shahupuri,Commercial Space,446,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,4145000,9294
+Kolhapur,Kasba Bawada,Residential Plot,3178,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8750000,2753
+Kolhapur,Rajarampuri,Commercial Space,1593,Commercial,1,3-5 years,Unfurnished,Customer Parking,10695000,6714
+Kolhapur,Kasba Bawada,Flat / Apartment,854,2 BHK,2,5-10 years,Unfurnished,Open Parking,3200000,3747
+Kolhapur,Rajarampuri,Row House,1447,3 BHK,3,5-10 years,Unfurnished,1 Covered,6825000,4717
+Kolhapur,Tarabai Park,Bungalow / Villa,2207,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,15560000,7050
+Kolhapur,Kasba Bawada,Row House,1051,2 BHK,2,1-3 years,Fully Furnished,1 Covered,5190000,4938
+Kolhapur,Kasba Bawada,Bungalow / Villa,2826,4 BHK,4,3-5 years,Unfurnished,2 Covered,13180000,4664
+Kolhapur,Kasba Bawada,Bungalow / Villa,2110,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,10085000,4780
+Kolhapur,Nagala Park,Commercial Space,892,Commercial,1,5-10 years,Unfurnished,Customer Parking,6860000,7691
+Kolhapur,Shahupuri,Bungalow / Villa,3136,3 BHK,3,10+ years,Fully Furnished,2 Covered,23205000,7400
+Kolhapur,Shahupuri,Commercial Space,697,Commercial,1,3-5 years,Unfurnished,Customer Parking,6155000,8831
+Kolhapur,Shahupuri,Row House,527,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,3555000,6746
+Sangli,Vishrambag,Bungalow / Villa,2018,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,11335000,5617
+Kolhapur,Nagala Park,Residential Plot,2151,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7490000,3482
+Kolhapur,New Shahupuri,Bungalow / Villa,2828,5+ BHK,5,3-5 years,Semi-Furnished,2 Covered,18110000,6404
+Kolhapur,Shahupuri,Bungalow / Villa,2195,3 BHK,3,5-10 years,Unfurnished,2 Covered,14355000,6540
+Pune,Baner,Bungalow / Villa,1935,3 BHK,3,10+ years,Semi-Furnished,2 Covered,19095000,9868
+Pune,Hinjewadi,Commercial Space,485,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,5950000,12268
+Kolhapur,Tarabai Park,Commercial Space,1335,Commercial,1,1-3 years,Unfurnished,Customer Parking,12440000,9318
+Kolhapur,Kalamba,Residential Plot,1401,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3000000,2141
+Kolhapur,Kasba Bawada,Row House,935,2 BHK,2,3-5 years,Semi-Furnished,1 Covered,4385000,4690
+Kolhapur,New Shahupuri,Flat / Apartment,1506,3 BHK,3,1-3 years,Unfurnished,1 Covered,7470000,4960
+Kolhapur,Shahupuri,Commercial Space,1608,Commercial,1,5-10 years,Unfurnished,Customer Parking,13105000,8150
+Pune,Kothrud,Flat / Apartment,635,1 BHK,1,3-5 years,Fully Furnished,1 Covered,6710000,10567
+Pune,Hinjewadi,Residential Plot,2758,Plot,0,New (0-1 yrs),Unfurnished,Roadside,12555000,4552
+Pune,Baner,Bungalow / Villa,2166,5+ BHK,5,5-10 years,Unfurnished,2 Covered,20085000,9273
+Satara,Sadar Bazar,Bungalow / Villa,2040,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,9720000,4765
+Kolhapur,New Shahupuri,Commercial Space,1513,Commercial,1,10+ years,Unfurnished,Customer Parking,9950000,6576
+Kolhapur,New Shahupuri,Commercial Space,1239,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,11710000,9451
+Kolhapur,Kasba Bawada,Residential Plot,3483,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8135000,2336
+Kolhapur,Ruikar Colony,Flat / Apartment,528,1 BHK,1,10+ years,Fully Furnished,Open Parking,2230000,4223
+Kolhapur,Kalamba,Bungalow / Villa,2130,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,8770000,4117
+Kolhapur,New Shahupuri,Residential Plot,2675,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8110000,3032
+Kolhapur,Ruikar Colony,Commercial Space,538,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3005000,5586
+Kolhapur,Kasba Bawada,Row House,1461,3 BHK,3,1-3 years,Fully Furnished,1 Covered,7350000,5031
+Kolhapur,Tarabai Park,Commercial Space,1638,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,15525000,9478
+Kolhapur,Ruikar Colony,Bungalow / Villa,3058,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,16015000,5237
+Kolhapur,Shahupuri,Residential Plot,2153,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9305000,4322
+Kolhapur,Rajarampuri,Commercial Space,1680,Commercial,1,1-3 years,Unfurnished,Customer Parking,13905000,8277
+Kolhapur,Ruikar Colony,Row House,1576,3 BHK,3,New (0-1 yrs),Unfurnished,1 Covered,8305000,5270
+Sangli,Gaonbhag,Residential Plot,3452,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8700000,2520
+Kolhapur,Ruikar Colony,Row House,1141,2 BHK,2,New (0-1 yrs),Fully Furnished,1 Covered,6280000,5504
+Kolhapur,New Shahupuri,Commercial Space,472,Commercial,1,5-10 years,Unfurnished,Customer Parking,3275000,6939
+Sangli,Gaonbhag,Commercial Space,514,Commercial,1,10+ years,Semi-Furnished,Customer Parking,2685000,5224
+Kolhapur,Ruikar Colony,Row House,558,1 BHK,1,New (0-1 yrs),Semi-Furnished,Open Parking,3050000,5466
+Satara,Camp,Residential Plot,1678,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4415000,2631
+Kolhapur,Rajarampuri,Row House,894,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,5355000,5990
+Kolhapur,Kasba Bawada,Bungalow / Villa,2029,4 BHK,4,1-3 years,Unfurnished,2 Covered,8760000,4317
+Kolhapur,New Shahupuri,Residential Plot,1831,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5850000,3195
+Kolhapur,Kasba Bawada,Row House,545,1 BHK,1,1-3 years,Fully Furnished,1 Covered,2425000,4450
+Kolhapur,Rajarampuri,Row House,672,1 BHK,1,3-5 years,Unfurnished,Open Parking,3085000,4591
+Sangli,Vishrambag,Residential Plot,2478,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7445000,3004
+Kolhapur,Nagala Park,Row House,1122,2 BHK,2,5-10 years,Semi-Furnished,1 Covered,6110000,5446
+Kolhapur,Rajarampuri,Residential Plot,3492,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11130000,3187
+Kolhapur,Ruikar Colony,Row House,592,1 BHK,1,1-3 years,Fully Furnished,1 Covered,3040000,5135
+Satara,Camp,Bungalow / Villa,1859,4 BHK,4,New (0-1 yrs),Fully Furnished,2 Covered,10135000,5452
+Kolhapur,Kalamba,Bungalow / Villa,3243,5+ BHK,5,5-10 years,Fully Furnished,2 Covered,14255000,4396
+Kolhapur,New Shahupuri,Residential Plot,1739,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5655000,3252
+Satara,Camp,Commercial Space,1035,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,6295000,6082
+Kolhapur,Kasba Bawada,Row House,943,2 BHK,2,3-5 years,Fully Furnished,Open Parking,4535000,4809
+Kolhapur,Tarabai Park,Row House,1086,2 BHK,2,3-5 years,Unfurnished,Open Parking,6930000,6381
+Kolhapur,Kalamba,Flat / Apartment,1134,2 BHK,2,New (0-1 yrs),Fully Furnished,Open Parking,4890000,4312
+Kolhapur,Nagala Park,Residential Plot,2198,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7795000,3546
+Kolhapur,Tarabai Park,Row House,671,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,4350000,6483
+Kolhapur,Tarabai Park,Residential Plot,3193,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11735000,3675
+Kolhapur,Tarabai Park,Commercial Space,760,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,6415000,8441
+Satara,Sadar Bazar,Commercial Space,1720,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,9940000,5779
+Kolhapur,Shahupuri,Bungalow / Villa,2727,5+ BHK,5,5-10 years,Semi-Furnished,2 Covered,22355000,8198
+Kolhapur,Ruikar Colony,Row House,1597,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,7050000,4415
+Kolhapur,Kalamba,Bungalow / Villa,3545,4 BHK,4,3-5 years,Unfurnished,2 Covered,15840000,4468
+Kolhapur,Ruikar Colony,Flat / Apartment,865,2 BHK,2,5-10 years,Unfurnished,Open Parking,3495000,4040
+Kolhapur,Kalamba,Commercial Space,1516,Commercial,1,1-3 years,Unfurnished,Customer Parking,8270000,5455
+Kolhapur,Ruikar Colony,Commercial Space,715,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,4825000,6748
+Kolhapur,Shahupuri,Commercial Space,1747,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,16910000,9679
+Satara,Sadar Bazar,Residential Plot,1936,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4590000,2371
+Kolhapur,New Shahupuri,Commercial Space,1127,Commercial,1,1-3 years,Unfurnished,Customer Parking,9140000,8110
+Kolhapur,Nagala Park,Residential Plot,2302,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8455000,3673
+Kolhapur,Rajarampuri,Flat / Apartment,1497,3 BHK,3,3-5 years,Fully Furnished,1 Covered,8275000,5528
+Pune,Wakad,Commercial Space,1458,Commercial,1,10+ years,Unfurnished,Customer Parking,13600000,9328
+Kolhapur,Tarabai Park,Residential Plot,2479,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9530000,3844
+Kolhapur,Rajarampuri,Commercial Space,1329,Commercial,1,10+ years,Semi-Furnished,Customer Parking,9530000,7171
+Kolhapur,Kasba Bawada,Row House,529,1 BHK,1,10+ years,Fully Furnished,Open Parking,2200000,4159
+Kolhapur,Shahupuri,Residential Plot,1411,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6020000,4266
+Kolhapur,Kasba Bawada,Commercial Space,568,Commercial,1,10+ years,Unfurnished,Customer Parking,2660000,4683
+Kolhapur,Shahupuri,Residential Plot,2350,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10015000,4262
+Kolhapur,Tarabai Park,Residential Plot,1915,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8075000,4217
+Kolhapur,New Shahupuri,Row House,586,1 BHK,1,1-3 years,Fully Furnished,Open Parking,3750000,6399
+Sangli,Vishrambag,Bungalow / Villa,3019,3 BHK,3,5-10 years,Semi-Furnished,2 Covered,14640000,4849
+Kolhapur,Shahupuri,Bungalow / Villa,2983,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,26180000,8776
+Kolhapur,Shahupuri,Commercial Space,1216,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,13495000,11098
+Pune,Hinjewadi,Commercial Space,1371,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,18535000,13519
+Kolhapur,New Shahupuri,Commercial Space,1789,Commercial,1,10+ years,Semi-Furnished,Customer Parking,13995000,7823
+Kolhapur,Ruikar Colony,Commercial Space,1650,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,11290000,6842
+Kolhapur,Kalamba,Commercial Space,1782,Commercial,1,10+ years,Unfurnished,Customer Parking,7595000,4262
+Pune,Wakad,Residential Plot,1243,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6090000,4899
+Kolhapur,Tarabai Park,Residential Plot,1625,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6530000,4018
+Kolhapur,Kasba Bawada,Row House,528,1 BHK,1,10+ years,Unfurnished,1 Covered,1730000,3277
+Pune,Kothrud,Flat / Apartment,674,1 BHK,1,5-10 years,Unfurnished,1 Covered,5215000,7737
+Kolhapur,New Shahupuri,Flat / Apartment,1482,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,6845000,4619
+Kolhapur,Rajarampuri,Commercial Space,1195,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10300000,8619
+Kolhapur,New Shahupuri,Flat / Apartment,952,2 BHK,2,5-10 years,Fully Furnished,1 Covered,5255000,5520
+Kolhapur,Kalamba,Bungalow / Villa,3057,5+ BHK,5,5-10 years,Unfurnished,2 Covered,10995000,3597
+Kolhapur,Kasba Bawada,Commercial Space,438,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,3095000,7066
+Satara,Sadar Bazar,Bungalow / Villa,3233,4 BHK,4,10+ years,Semi-Furnished,2 Covered,11845000,3664
+Satara,Sadar Bazar,Commercial Space,1227,Commercial,1,10+ years,Unfurnished,Customer Parking,5270000,4295
+Satara,Camp,Residential Plot,3392,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8780000,2588
+Kolhapur,Rajarampuri,Flat / Apartment,1123,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,6610000,5886
+Kolhapur,Shahupuri,Residential Plot,1361,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5915000,4346
+Kolhapur,Kalamba,Flat / Apartment,1602,3 BHK,3,5-10 years,Semi-Furnished,1 Covered,5540000,3458
+Kolhapur,Nagala Park,Flat / Apartment,1553,3 BHK,3,5-10 years,Unfurnished,Open Parking,7040000,4533
+Kolhapur,New Shahupuri,Residential Plot,3040,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9130000,3003
+Kolhapur,Rajarampuri,Commercial Space,642,Commercial,1,10+ years,Unfurnished,Customer Parking,4220000,6573
+Pune,Baner,Flat / Apartment,556,1 BHK,1,New (0-1 yrs),Semi-Furnished,Open Parking,5415000,9739
+Pune,Kothrud,Bungalow / Villa,3095,3 BHK,3,New (0-1 yrs),Semi-Furnished,2 Covered,40165000,12977
+Kolhapur,Tarabai Park,Flat / Apartment,962,2 BHK,2,1-3 years,Unfurnished,Open Parking,5545000,5764
+Satara,Sadar Bazar,Flat / Apartment,1544,3 BHK,3,1-3 years,Fully Furnished,Open Parking,6910000,4475
+Kolhapur,Rajarampuri,Residential Plot,1910,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5845000,3060
+Kolhapur,Kalamba,Bungalow / Villa,3226,4 BHK,4,1-3 years,Fully Furnished,2 Covered,16015000,4964
+Kolhapur,Shahupuri,Flat / Apartment,1563,3 BHK,3,1-3 years,Semi-Furnished,1 Covered,10730000,6865
+Kolhapur,Tarabai Park,Residential Plot,2362,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9245000,3914
+Satara,Camp,Bungalow / Villa,2093,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,9215000,4403
+Kolhapur,Shahupuri,Commercial Space,1653,Commercial,1,3-5 years,Unfurnished,Customer Parking,15850000,9589
+Kolhapur,Nagala Park,Flat / Apartment,1298,3 BHK,3,3-5 years,Fully Furnished,1 Covered,7895000,6082
+Sangli,Vishrambag,Bungalow / Villa,2030,3 BHK,3,5-10 years,Fully Furnished,2 Covered,10850000,5345
+Kolhapur,Rajarampuri,Row House,957,2 BHK,2,3-5 years,Semi-Furnished,Open Parking,5685000,5940
+Kolhapur,Tarabai Park,Flat / Apartment,1340,3 BHK,3,New (0-1 yrs),Unfurnished,Open Parking,7835000,5847
+Satara,Sadar Bazar,Commercial Space,807,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,4975000,6165
+Kolhapur,Nagala Park,Commercial Space,809,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,6885000,8511
+Kolhapur,Kalamba,Bungalow / Villa,2242,5+ BHK,5,1-3 years,Semi-Furnished,2 Covered,10290000,4590
+Kolhapur,Nagala Park,Row House,953,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,6440000,6758
+Kolhapur,Tarabai Park,Commercial Space,1339,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,13865000,10355
+Pune,Baner,Residential Plot,3464,Plot,0,New (0-1 yrs),Unfurnished,Roadside,18545000,5354
+Satara,Camp,Residential Plot,3139,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8305000,2646
+Pune,Baner,Row House,1146,2 BHK,2,10+ years,Unfurnished,1 Covered,9690000,8455
+Kolhapur,Rajarampuri,Flat / Apartment,1108,2 BHK,2,5-10 years,Unfurnished,Open Parking,4955000,4472
+Kolhapur,New Shahupuri,Commercial Space,892,Commercial,1,10+ years,Unfurnished,Customer Parking,6050000,6783
+Pune,Baner,Row House,972,2 BHK,2,New (0-1 yrs),Fully Furnished,1 Covered,11635000,11970
+Kolhapur,New Shahupuri,Residential Plot,1299,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4425000,3406
+Kolhapur,Kalamba,Bungalow / Villa,3417,4 BHK,4,5-10 years,Fully Furnished,2 Covered,14040000,4109
+Kolhapur,Ruikar Colony,Residential Plot,1333,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3770000,2828
+Kolhapur,Nagala Park,Flat / Apartment,1421,3 BHK,3,New (0-1 yrs),Fully Furnished,Open Parking,8175000,5753
+Kolhapur,Rajarampuri,Row House,939,2 BHK,2,10+ years,Fully Furnished,1 Covered,5055000,5383
+Kolhapur,Ruikar Colony,Bungalow / Villa,2905,3 BHK,3,5-10 years,Fully Furnished,2 Covered,18420000,6341
+Kolhapur,Nagala Park,Bungalow / Villa,2456,4 BHK,4,10+ years,Semi-Furnished,2 Covered,15050000,6128
+Kolhapur,Ruikar Colony,Row House,1098,2 BHK,2,10+ years,Fully Furnished,1 Covered,5270000,4800
+Sangli,Gaonbhag,Residential Plot,2707,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6055000,2237
+Kolhapur,Tarabai Park,Commercial Space,766,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,7245000,9458
+Kolhapur,Shahupuri,Commercial Space,708,Commercial,1,10+ years,Unfurnished,Customer Parking,5160000,7288
+Pune,Hinjewadi,Row House,1077,2 BHK,2,New (0-1 yrs),Fully Furnished,Open Parking,9725000,9030
+Pune,Wakad,Commercial Space,1585,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,21340000,13464
+Satara,Sadar Bazar,Row House,1317,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,5415000,4112
+Kolhapur,Shahupuri,Row House,1083,2 BHK,2,10+ years,Unfurnished,1 Covered,6535000,6034
+Pune,Baner,Bungalow / Villa,2039,3 BHK,3,10+ years,Semi-Furnished,2 Covered,18080000,8867
+Kolhapur,Nagala Park,Residential Plot,1342,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4925000,3670
+Kolhapur,Ruikar Colony,Commercial Space,1505,Commercial,1,10+ years,Unfurnished,Customer Parking,8110000,5389
+Kolhapur,New Shahupuri,Bungalow / Villa,3741,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,24210000,6472
+Kolhapur,Ruikar Colony,Row House,998,2 BHK,2,1-3 years,Fully Furnished,Open Parking,5635000,5646
+Kolhapur,Shahupuri,Residential Plot,1678,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6760000,4029
+Kolhapur,Nagala Park,Commercial Space,1131,Commercial,1,3-5 years,Unfurnished,Customer Parking,8595000,7599
+Kolhapur,Nagala Park,Row House,525,1 BHK,1,10+ years,Unfurnished,Open Parking,2715000,5171
+Kolhapur,Kalamba,Bungalow / Villa,2804,4 BHK,4,10+ years,Fully Furnished,2 Covered,12370000,4412
+Sangli,Gaonbhag,Bungalow / Villa,3266,4 BHK,4,5-10 years,Semi-Furnished,2 Covered,14195000,4346
+Kolhapur,Kasba Bawada,Commercial Space,1548,Commercial,1,1-3 years,Unfurnished,Customer Parking,9650000,6234
+Kolhapur,New Shahupuri,Row House,628,1 BHK,1,5-10 years,Fully Furnished,1 Covered,3870000,6162
+Kolhapur,Kasba Bawada,Commercial Space,1475,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10765000,7298
+Kolhapur,Kalamba,Row House,939,2 BHK,2,5-10 years,Fully Furnished,1 Covered,3490000,3717
+Kolhapur,New Shahupuri,Flat / Apartment,1149,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,5215000,4539
+Kolhapur,Kasba Bawada,Row House,1575,3 BHK,3,New (0-1 yrs),Semi-Furnished,Open Parking,7345000,4663
+Pune,Kothrud,Flat / Apartment,1102,2 BHK,2,10+ years,Unfurnished,Open Parking,8510000,7722
+Kolhapur,Kasba Bawada,Commercial Space,644,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3495000,5427
+Kolhapur,Rajarampuri,Bungalow / Villa,2454,4 BHK,4,1-3 years,Fully Furnished,2 Covered,16420000,6691
+Kolhapur,Kalamba,Row House,594,1 BHK,1,10+ years,Semi-Furnished,1 Covered,2055000,3460
+Kolhapur,Tarabai Park,Residential Plot,1884,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7315000,3883
+Kolhapur,Kasba Bawada,Row House,1607,3 BHK,3,3-5 years,Fully Furnished,1 Covered,7945000,4944
+Kolhapur,Shahupuri,Residential Plot,2352,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10280000,4371
+Kolhapur,Shahupuri,Flat / Apartment,559,1 BHK,1,1-3 years,Fully Furnished,1 Covered,4410000,7889
+Kolhapur,Kalamba,Commercial Space,556,Commercial,1,1-3 years,Unfurnished,Customer Parking,2710000,4874
+Kolhapur,Ruikar Colony,Bungalow / Villa,3473,4 BHK,4,10+ years,Fully Furnished,2 Covered,20260000,5834
+Kolhapur,Kasba Bawada,Flat / Apartment,1310,3 BHK,3,1-3 years,Unfurnished,1 Covered,4650000,3550
+Kolhapur,Tarabai Park,Commercial Space,628,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,6325000,10072
+Kolhapur,Nagala Park,Flat / Apartment,651,1 BHK,1,New (0-1 yrs),Fully Furnished,Open Parking,4045000,6214
+Kolhapur,Kasba Bawada,Flat / Apartment,551,1 BHK,1,1-3 years,Fully Furnished,1 Covered,2320000,4211
+Kolhapur,Shahupuri,Row House,1428,3 BHK,3,1-3 years,Semi-Furnished,1 Covered,11490000,8046
+Kolhapur,Rajarampuri,Residential Plot,2088,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6980000,3343
+Kolhapur,Rajarampuri,Flat / Apartment,649,1 BHK,1,5-10 years,Fully Furnished,Open Parking,3480000,5362
+Kolhapur,Tarabai Park,Bungalow / Villa,3509,4 BHK,4,5-10 years,Semi-Furnished,2 Covered,23610000,6728
+Kolhapur,Ruikar Colony,Flat / Apartment,906,2 BHK,2,1-3 years,Fully Furnished,Open Parking,4890000,5397
+Kolhapur,Rajarampuri,Flat / Apartment,1102,2 BHK,2,5-10 years,Unfurnished,Open Parking,4825000,4378
+Kolhapur,New Shahupuri,Bungalow / Villa,2934,4 BHK,4,5-10 years,Semi-Furnished,2 Covered,17660000,6019
+Satara,Sadar Bazar,Bungalow / Villa,1826,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,8895000,4871
+Kolhapur,Tarabai Park,Bungalow / Villa,2608,4 BHK,4,10+ years,Fully Furnished,2 Covered,17210000,6599
+Pune,Kothrud,Row House,606,1 BHK,1,10+ years,Unfurnished,Open Parking,4635000,7649
+Kolhapur,New Shahupuri,Row House,1642,3 BHK,3,10+ years,Fully Furnished,Open Parking,9690000,5901
+Kolhapur,Kalamba,Row House,1057,2 BHK,2,10+ years,Semi-Furnished,Open Parking,3435000,3250
+Kolhapur,Kasba Bawada,Commercial Space,1418,Commercial,1,1-3 years,Unfurnished,Customer Parking,7485000,5279
+Kolhapur,Tarabai Park,Commercial Space,1788,Commercial,1,1-3 years,Unfurnished,Customer Parking,16360000,9150
+Kolhapur,Kasba Bawada,Residential Plot,1594,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3770000,2365
+Kolhapur,New Shahupuri,Commercial Space,813,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,6475000,7964
+Kolhapur,Rajarampuri,Flat / Apartment,910,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,4190000,4604
+Kolhapur,Shahupuri,Residential Plot,2441,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9740000,3990
+Kolhapur,Kalamba,Commercial Space,624,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3205000,5136
+Kolhapur,Shahupuri,Residential Plot,1428,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6025000,4219
+Kolhapur,Kalamba,Residential Plot,2644,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5845000,2211
+Kolhapur,Rajarampuri,Bungalow / Villa,3514,4 BHK,4,10+ years,Semi-Furnished,2 Covered,17545000,4993
+Kolhapur,Kalamba,Flat / Apartment,1026,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,3140000,3060
+Kolhapur,Kasba Bawada,Residential Plot,1547,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3705000,2395
+Kolhapur,Shahupuri,Flat / Apartment,1416,3 BHK,3,5-10 years,Unfurnished,Open Parking,8595000,6070
+Kolhapur,Rajarampuri,Commercial Space,1604,Commercial,1,3-5 years,Unfurnished,Customer Parking,11745000,7322
+Kolhapur,Tarabai Park,Commercial Space,604,Commercial,1,3-5 years,Unfurnished,Customer Parking,5375000,8899
+Sangli,Vishrambag,Residential Plot,2426,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6865000,2830
+Kolhapur,Tarabai Park,Residential Plot,2076,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7670000,3695
+Kolhapur,Kalamba,Bungalow / Villa,3079,5+ BHK,5,10+ years,Unfurnished,2 Covered,9995000,3246
+Kolhapur,New Shahupuri,Commercial Space,829,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,8050000,9710
+Kolhapur,Kasba Bawada,Commercial Space,1758,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,11470000,6524
+Kolhapur,New Shahupuri,Residential Plot,1939,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6115000,3154
+Kolhapur,Shahupuri,Residential Plot,3244,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13335000,4111
+Satara,Sadar Bazar,Residential Plot,2976,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7575000,2545
+Kolhapur,Nagala Park,Row House,925,2 BHK,2,1-3 years,Unfurnished,Open Parking,5865000,6341
+Kolhapur,Tarabai Park,Bungalow / Villa,3532,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,26530000,7511
+Pune,Hinjewadi,Bungalow / Villa,2032,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,18925000,9313
+Kolhapur,New Shahupuri,Residential Plot,2986,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10255000,3434
+Kolhapur,Shahupuri,Row House,527,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,3610000,6850
+Kolhapur,Rajarampuri,Flat / Apartment,600,1 BHK,1,3-5 years,Fully Furnished,1 Covered,3305000,5508
+Kolhapur,Kalamba,Bungalow / Villa,2283,3 BHK,3,10+ years,Fully Furnished,2 Covered,8670000,3798
+Sangli,Gaonbhag,Flat / Apartment,673,1 BHK,1,3-5 years,Unfurnished,Open Parking,2580000,3834
+Pune,Hinjewadi,Bungalow / Villa,2095,3 BHK,3,1-3 years,Unfurnished,2 Covered,18405000,8785
+Kolhapur,Rajarampuri,Commercial Space,1492,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,12610000,8452
+Kolhapur,Nagala Park,Row House,612,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,3515000,5743
+Kolhapur,Rajarampuri,Bungalow / Villa,2318,5+ BHK,5,3-5 years,Semi-Furnished,2 Covered,15625000,6741
+Kolhapur,Tarabai Park,Residential Plot,2168,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8960000,4133
+Kolhapur,Kalamba,Row House,896,2 BHK,2,3-5 years,Unfurnished,1 Covered,3185000,3555
+Kolhapur,Kalamba,Flat / Apartment,891,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,2985000,3350
+Kolhapur,Shahupuri,Row House,1283,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,9255000,7214
+Pune,Hinjewadi,Bungalow / Villa,1806,4 BHK,4,3-5 years,Unfurnished,2 Covered,15580000,8627
+Kolhapur,Nagala Park,Residential Plot,1732,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6715000,3877
+Kolhapur,Ruikar Colony,Commercial Space,1379,Commercial,1,3-5 years,Unfurnished,Customer Parking,8800000,6381
+Sangli,Vishrambag,Flat / Apartment,1038,2 BHK,2,5-10 years,Unfurnished,Open Parking,3885000,3743
+Pune,Kothrud,Commercial Space,806,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,11535000,14311
+Kolhapur,Kasba Bawada,Bungalow / Villa,1982,4 BHK,4,10+ years,Unfurnished,2 Covered,6855000,3459
+Kolhapur,New Shahupuri,Commercial Space,642,Commercial,1,1-3 years,Unfurnished,Customer Parking,5100000,7944
+Sangli,Gaonbhag,Commercial Space,1182,Commercial,1,5-10 years,Unfurnished,Customer Parking,6080000,5144
+Sangli,Vishrambag,Commercial Space,769,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,4850000,6307
+Kolhapur,New Shahupuri,Bungalow / Villa,2557,5+ BHK,5,5-10 years,Fully Furnished,2 Covered,15150000,5925
+Kolhapur,Ruikar Colony,Commercial Space,834,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,6115000,7332
+Kolhapur,Rajarampuri,Flat / Apartment,970,2 BHK,2,3-5 years,Semi-Furnished,1 Covered,4315000,4448
+Kolhapur,Kasba Bawada,Commercial Space,1774,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,11665000,6576
+Kolhapur,Shahupuri,Residential Plot,3218,Plot,0,New (0-1 yrs),Unfurnished,Roadside,14020000,4357
+Kolhapur,Ruikar Colony,Residential Plot,2973,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7995000,2689
+Kolhapur,Shahupuri,Commercial Space,975,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,9675000,9923
+Kolhapur,Kasba Bawada,Residential Plot,2482,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6595000,2657
+Kolhapur,New Shahupuri,Bungalow / Villa,2938,5+ BHK,5,5-10 years,Fully Furnished,2 Covered,17545000,5972
+Kolhapur,Shahupuri,Flat / Apartment,983,2 BHK,2,5-10 years,Unfurnished,Open Parking,5360000,5453
+Kolhapur,New Shahupuri,Row House,1537,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,8150000,5303
+Kolhapur,Ruikar Colony,Flat / Apartment,592,1 BHK,1,1-3 years,Unfurnished,Open Parking,2735000,4620
+Kolhapur,Rajarampuri,Residential Plot,1939,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6465000,3334
+Kolhapur,New Shahupuri,Flat / Apartment,863,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,4870000,5643
+Sangli,Vishrambag,Flat / Apartment,637,1 BHK,1,5-10 years,Fully Furnished,Open Parking,2990000,4694
+Kolhapur,Rajarampuri,Row House,679,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,3720000,5479
+Sangli,Gaonbhag,Flat / Apartment,1286,3 BHK,3,10+ years,Fully Furnished,Open Parking,4195000,3262
+Kolhapur,Kalamba,Flat / Apartment,573,1 BHK,1,5-10 years,Unfurnished,Open Parking,1735000,3028
+Pune,Kothrud,Row House,1071,2 BHK,2,3-5 years,Fully Furnished,1 Covered,12185000,11377
+Pune,Hinjewadi,Commercial Space,1194,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,14155000,11855
+Kolhapur,Ruikar Colony,Residential Plot,1963,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5830000,2970
+Kolhapur,Ruikar Colony,Commercial Space,1785,Commercial,1,1-3 years,Unfurnished,Customer Parking,12630000,7076
+Kolhapur,Tarabai Park,Row House,1073,2 BHK,2,5-10 years,Unfurnished,Open Parking,6120000,5704
+Sangli,Vishrambag,Residential Plot,2951,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7955000,2696
+Kolhapur,Rajarampuri,Residential Plot,1640,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5360000,3268
+Kolhapur,Kasba Bawada,Row House,1149,2 BHK,2,10+ years,Unfurnished,1 Covered,3770000,3281
+Kolhapur,Shahupuri,Commercial Space,492,Commercial,1,5-10 years,Unfurnished,Customer Parking,4320000,8780
+Satara,Sadar Bazar,Row House,574,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,2520000,4390
+Kolhapur,Rajarampuri,Flat / Apartment,909,2 BHK,2,1-3 years,Unfurnished,Open Parking,4450000,4895
+Satara,Sadar Bazar,Residential Plot,2677,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6645000,2482
+Satara,Sadar Bazar,Flat / Apartment,554,1 BHK,1,1-3 years,Unfurnished,1 Covered,1965000,3547
+Kolhapur,Nagala Park,Commercial Space,1728,Commercial,1,1-3 years,Unfurnished,Customer Parking,15010000,8686
+Pune,Kothrud,Row House,925,2 BHK,2,5-10 years,Semi-Furnished,1 Covered,8335000,9011
+Kolhapur,New Shahupuri,Commercial Space,1365,Commercial,1,5-10 years,Unfurnished,Customer Parking,10010000,7333
+Kolhapur,Kalamba,Flat / Apartment,854,2 BHK,2,5-10 years,Unfurnished,Open Parking,2770000,3244
+Kolhapur,Kasba Bawada,Flat / Apartment,1054,2 BHK,2,10+ years,Semi-Furnished,Open Parking,3455000,3278
+Kolhapur,Kalamba,Residential Plot,2493,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5835000,2341
+Satara,Sadar Bazar,Flat / Apartment,1027,2 BHK,2,5-10 years,Semi-Furnished,1 Covered,3315000,3228
+Kolhapur,Ruikar Colony,Commercial Space,875,Commercial,1,10+ years,Unfurnished,Customer Parking,5240000,5989
+Kolhapur,New Shahupuri,Bungalow / Villa,3608,4 BHK,4,5-10 years,Fully Furnished,2 Covered,24455000,6778
+Sangli,Gaonbhag,Bungalow / Villa,3073,3 BHK,3,New (0-1 yrs),Semi-Furnished,2 Covered,16000000,5207
+Kolhapur,New Shahupuri,Flat / Apartment,1102,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,5940000,5390
+Kolhapur,Kasba Bawada,Row House,1331,3 BHK,3,10+ years,Unfurnished,1 Covered,4170000,3133
+Kolhapur,Nagala Park,Flat / Apartment,1364,3 BHK,3,3-5 years,Semi-Furnished,Open Parking,7905000,5795
+Kolhapur,Kasba Bawada,Bungalow / Villa,3547,5+ BHK,5,10+ years,Fully Furnished,2 Covered,16705000,4710
+Kolhapur,New Shahupuri,Commercial Space,627,Commercial,1,10+ years,Unfurnished,Customer Parking,4405000,7026
+Kolhapur,Tarabai Park,Bungalow / Villa,3090,3 BHK,3,3-5 years,Unfurnished,2 Covered,20575000,6659
+Satara,Camp,Bungalow / Villa,3125,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,15865000,5077
+Kolhapur,Kalamba,Flat / Apartment,641,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,2045000,3190
+Satara,Sadar Bazar,Bungalow / Villa,2110,5+ BHK,5,1-3 years,Semi-Furnished,2 Covered,9800000,4645
+Kolhapur,Kalamba,Commercial Space,1457,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,8870000,6088
+Kolhapur,Tarabai Park,Flat / Apartment,1011,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,5810000,5747
+Kolhapur,Shahupuri,Residential Plot,1436,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6665000,4641
+Kolhapur,Kasba Bawada,Row House,854,2 BHK,2,10+ years,Semi-Furnished,1 Covered,3215000,3765
+Kolhapur,New Shahupuri,Row House,1457,3 BHK,3,3-5 years,Unfurnished,1 Covered,7295000,5007
+Kolhapur,Shahupuri,Residential Plot,3415,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13860000,4059
+Kolhapur,Kasba Bawada,Residential Plot,2595,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6845000,2638
+Kolhapur,Kasba Bawada,Bungalow / Villa,3504,4 BHK,4,5-10 years,Fully Furnished,2 Covered,17345000,4950
+Kolhapur,Ruikar Colony,Row House,1509,3 BHK,3,New (0-1 yrs),Semi-Furnished,1 Covered,9005000,5968
+Kolhapur,Kasba Bawada,Residential Plot,1221,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3120000,2555
+Kolhapur,Nagala Park,Row House,995,2 BHK,2,10+ years,Fully Furnished,1 Covered,5895000,5925
+Kolhapur,Ruikar Colony,Residential Plot,1988,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6240000,3139
+Kolhapur,Kalamba,Commercial Space,567,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,3365000,5935
+Kolhapur,New Shahupuri,Flat / Apartment,1119,2 BHK,2,10+ years,Semi-Furnished,Open Parking,4890000,4370
+Kolhapur,New Shahupuri,Commercial Space,1253,Commercial,1,1-3 years,Unfurnished,Customer Parking,9935000,7929
+Pune,Kothrud,Bungalow / Villa,2732,4 BHK,4,1-3 years,Unfurnished,2 Covered,31580000,11559
+Satara,Camp,Flat / Apartment,1142,2 BHK,2,New (0-1 yrs),Semi-Furnished,1 Covered,4635000,4059
+Sangli,Gaonbhag,Commercial Space,457,Commercial,1,1-3 years,Unfurnished,Customer Parking,2645000,5788
+Sangli,Vishrambag,Bungalow / Villa,3477,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,18635000,5360
+Kolhapur,Rajarampuri,Commercial Space,1385,Commercial,1,10+ years,Semi-Furnished,Customer Parking,9815000,7087
+Satara,Camp,Bungalow / Villa,2833,5+ BHK,5,5-10 years,Semi-Furnished,2 Covered,13365000,4718
+Kolhapur,Kalamba,Commercial Space,876,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,5030000,5742
+Satara,Sadar Bazar,Flat / Apartment,526,1 BHK,1,3-5 years,Fully Furnished,1 Covered,2135000,4059
+Kolhapur,Rajarampuri,Residential Plot,3337,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10455000,3133
+Kolhapur,Rajarampuri,Flat / Apartment,1522,3 BHK,3,New (0-1 yrs),Unfurnished,Open Parking,7070000,4645
+Satara,Camp,Residential Plot,2512,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6710000,2671
+Kolhapur,Rajarampuri,Row House,942,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,5520000,5860
+Kolhapur,Tarabai Park,Residential Plot,1888,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6905000,3657
+Kolhapur,Tarabai Park,Bungalow / Villa,2428,4 BHK,4,1-3 years,Fully Furnished,2 Covered,19105000,7869
+Kolhapur,Rajarampuri,Flat / Apartment,1049,2 BHK,2,3-5 years,Unfurnished,1 Covered,4960000,4728
+Kolhapur,Tarabai Park,Flat / Apartment,581,1 BHK,1,10+ years,Fully Furnished,1 Covered,3230000,5559
+Kolhapur,Tarabai Park,Row House,601,1 BHK,1,10+ years,Semi-Furnished,Open Parking,3210000,5341
+Kolhapur,Nagala Park,Flat / Apartment,1133,2 BHK,2,New (0-1 yrs),Fully Furnished,1 Covered,7745000,6836
+Sangli,Gaonbhag,Commercial Space,571,Commercial,1,1-3 years,Unfurnished,Customer Parking,3395000,5946
+Kolhapur,Nagala Park,Residential Plot,2935,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10670000,3635
+Kolhapur,New Shahupuri,Residential Plot,2384,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8785000,3685
+Kolhapur,New Shahupuri,Row House,1378,3 BHK,3,5-10 years,Fully Furnished,Open Parking,8310000,6030
+Sangli,Vishrambag,Bungalow / Villa,3313,5+ BHK,5,New (0-1 yrs),Fully Furnished,2 Covered,19290000,5823
+Pune,Wakad,Commercial Space,831,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,10885000,13099
+Sangli,Vishrambag,Row House,957,2 BHK,2,10+ years,Semi-Furnished,Open Parking,3645000,3809
+Kolhapur,Rajarampuri,Residential Plot,3151,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9580000,3040
+Satara,Sadar Bazar,Commercial Space,1502,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,8535000,5682
+Satara,Camp,Row House,1033,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,4560000,4414
+Satara,Camp,Bungalow / Villa,3321,3 BHK,3,3-5 years,Semi-Furnished,2 Covered,15530000,4676
+Kolhapur,Kasba Bawada,Bungalow / Villa,2279,4 BHK,4,New (0-1 yrs),Semi-Furnished,2 Covered,11730000,5147
+Pune,Kothrud,Bungalow / Villa,3481,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,43255000,12426
+Kolhapur,Nagala Park,Residential Plot,1918,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6410000,3342
+Pune,Wakad,Residential Plot,2133,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11885000,5572
+Kolhapur,Rajarampuri,Residential Plot,2235,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7645000,3421
+Kolhapur,Kalamba,Flat / Apartment,1071,2 BHK,2,3-5 years,Semi-Furnished,1 Covered,3950000,3688
+Kolhapur,Rajarampuri,Bungalow / Villa,1896,4 BHK,4,10+ years,Semi-Furnished,2 Covered,10015000,5282
+Kolhapur,Ruikar Colony,Flat / Apartment,1262,3 BHK,3,1-3 years,Fully Furnished,Open Parking,6075000,4814
+Kolhapur,Ruikar Colony,Row House,680,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,4040000,5941
+Kolhapur,Ruikar Colony,Row House,547,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,2705000,4945
+Kolhapur,Nagala Park,Flat / Apartment,1567,3 BHK,3,New (0-1 yrs),Semi-Furnished,Open Parking,9285000,5925
+Kolhapur,Kalamba,Row House,1283,3 BHK,3,New (0-1 yrs),Unfurnished,Open Parking,4540000,3539
+Kolhapur,Tarabai Park,Flat / Apartment,1278,3 BHK,3,New (0-1 yrs),Fully Furnished,Open Parking,9425000,7375
+Kolhapur,Kalamba,Bungalow / Villa,3570,5+ BHK,5,10+ years,Fully Furnished,2 Covered,13010000,3644
+Kolhapur,Kalamba,Residential Plot,1614,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3725000,2308
+Kolhapur,New Shahupuri,Residential Plot,2544,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8700000,3420
+Kolhapur,Tarabai Park,Residential Plot,1993,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8390000,4210
+Kolhapur,Kasba Bawada,Row House,1096,2 BHK,2,10+ years,Fully Furnished,Open Parking,4120000,3759
+Kolhapur,Shahupuri,Row House,1473,3 BHK,3,3-5 years,Fully Furnished,Open Parking,12870000,8737
+Pune,Hinjewadi,Row House,1425,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,12630000,8863
+Kolhapur,Nagala Park,Residential Plot,3491,Plot,0,New (0-1 yrs),Unfurnished,Roadside,12980000,3718
+Kolhapur,Nagala Park,Bungalow / Villa,3408,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,25405000,7455
+Satara,Sadar Bazar,Residential Plot,2574,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6140000,2385
+Kolhapur,Tarabai Park,Commercial Space,486,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,5025000,10340
+Kolhapur,Nagala Park,Commercial Space,1677,Commercial,1,1-3 years,Unfurnished,Customer Parking,14565000,8685
+Sangli,Gaonbhag,Bungalow / Villa,2619,3 BHK,3,3-5 years,Unfurnished,2 Covered,10145000,3874
+Kolhapur,Tarabai Park,Bungalow / Villa,2395,4 BHK,4,10+ years,Unfurnished,2 Covered,15615000,6520
+Kolhapur,Rajarampuri,Bungalow / Villa,2205,4 BHK,4,1-3 years,Unfurnished,2 Covered,12955000,5875
+Kolhapur,Nagala Park,Bungalow / Villa,2201,3 BHK,3,3-5 years,Unfurnished,2 Covered,12580000,5716
+Satara,Camp,Row House,598,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,2865000,4791
+Satara,Camp,Flat / Apartment,553,1 BHK,1,1-3 years,Unfurnished,Open Parking,2125000,3843
+Kolhapur,Nagala Park,Flat / Apartment,1550,3 BHK,3,10+ years,Unfurnished,Open Parking,6995000,4513
+Kolhapur,Kasba Bawada,Bungalow / Villa,3543,5+ BHK,5,5-10 years,Fully Furnished,2 Covered,17025000,4805
+Kolhapur,Shahupuri,Residential Plot,2789,Plot,0,New (0-1 yrs),Unfurnished,Roadside,12315000,4416
+Kolhapur,Shahupuri,Row House,1441,3 BHK,3,5-10 years,Fully Furnished,Open Parking,10885000,7554
+Kolhapur,Rajarampuri,Bungalow / Villa,2249,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,14155000,6294
+Kolhapur,Kalamba,Residential Plot,1843,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4165000,2260
+Kolhapur,Tarabai Park,Row House,1115,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,7790000,6987
+Kolhapur,New Shahupuri,Commercial Space,1285,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,10755000,8370
+Kolhapur,Shahupuri,Commercial Space,878,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10285000,11714
+Kolhapur,Tarabai Park,Row House,545,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,3390000,6220
+Kolhapur,Ruikar Colony,Row House,990,2 BHK,2,10+ years,Unfurnished,1 Covered,4340000,4384
+Kolhapur,Kasba Bawada,Flat / Apartment,994,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,3925000,3949
+Kolhapur,Shahupuri,Commercial Space,866,Commercial,1,1-3 years,Unfurnished,Customer Parking,8860000,10231
+Kolhapur,New Shahupuri,Commercial Space,1097,Commercial,1,3-5 years,Unfurnished,Customer Parking,8030000,7320
+Satara,Camp,Commercial Space,1321,Commercial,1,3-5 years,Unfurnished,Customer Parking,7485000,5666
+Kolhapur,Rajarampuri,Commercial Space,1749,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,13260000,7581
+Satara,Sadar Bazar,Row House,1261,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,5965000,4730
+Satara,Sadar Bazar,Bungalow / Villa,3742,4 BHK,4,10+ years,Unfurnished,2 Covered,13045000,3486
+Kolhapur,New Shahupuri,Row House,563,1 BHK,1,10+ years,Unfurnished,1 Covered,2470000,4387
+Kolhapur,Rajarampuri,Bungalow / Villa,2207,3 BHK,3,3-5 years,Semi-Furnished,2 Covered,12825000,5811
+Kolhapur,New Shahupuri,Flat / Apartment,1115,2 BHK,2,1-3 years,Unfurnished,Open Parking,5540000,4969
+Pune,Hinjewadi,Commercial Space,540,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,6525000,12083
+Kolhapur,New Shahupuri,Bungalow / Villa,3036,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,16275000,5361
+Sangli,Vishrambag,Flat / Apartment,634,1 BHK,1,5-10 years,Unfurnished,1 Covered,2370000,3738
+Kolhapur,New Shahupuri,Commercial Space,1347,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,11080000,8226
+Sangli,Gaonbhag,Commercial Space,1655,Commercial,1,5-10 years,Unfurnished,Customer Parking,8330000,5033
+Kolhapur,Kalamba,Commercial Space,1187,Commercial,1,10+ years,Unfurnished,Customer Parking,4855000,4090
+Pune,Baner,Row House,1525,3 BHK,3,New (0-1 yrs),Semi-Furnished,1 Covered,16660000,10925
+Kolhapur,Ruikar Colony,Flat / Apartment,649,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,2535000,3906
+Kolhapur,New Shahupuri,Flat / Apartment,638,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,3160000,4953
+Kolhapur,Tarabai Park,Bungalow / Villa,2469,5+ BHK,5,5-10 years,Fully Furnished,2 Covered,18695000,7572
+Kolhapur,Nagala Park,Commercial Space,687,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,6335000,9221
+Kolhapur,Shahupuri,Row House,656,1 BHK,1,5-10 years,Fully Furnished,1 Covered,4495000,6852
+Kolhapur,Kasba Bawada,Bungalow / Villa,2702,4 BHK,4,1-3 years,Unfurnished,2 Covered,11890000,4400
+Kolhapur,New Shahupuri,Flat / Apartment,1517,3 BHK,3,New (0-1 yrs),Fully Furnished,Open Parking,9585000,6318
+Kolhapur,Rajarampuri,Flat / Apartment,953,2 BHK,2,3-5 years,Unfurnished,1 Covered,4035000,4234
+Kolhapur,Rajarampuri,Row House,536,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,3085000,5756
+Kolhapur,Tarabai Park,Row House,1137,2 BHK,2,1-3 years,Fully Furnished,1 Covered,9280000,8162
+Kolhapur,Nagala Park,Bungalow / Villa,2016,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,13170000,6533
+Kolhapur,Kalamba,Bungalow / Villa,2739,3 BHK,3,3-5 years,Unfurnished,2 Covered,10790000,3939
+Satara,Sadar Bazar,Residential Plot,3246,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7425000,2287
+Pune,Wakad,Flat / Apartment,1416,3 BHK,3,5-10 years,Fully Furnished,1 Covered,11200000,7910
+Sangli,Gaonbhag,Flat / Apartment,859,2 BHK,2,10+ years,Fully Furnished,Open Parking,3065000,3568
+Kolhapur,Nagala Park,Flat / Apartment,1638,3 BHK,3,3-5 years,Unfurnished,1 Covered,8740000,5336
+Kolhapur,Tarabai Park,Flat / Apartment,615,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,3445000,5602
+Kolhapur,Nagala Park,Residential Plot,3017,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11730000,3888
+Kolhapur,Ruikar Colony,Flat / Apartment,1462,3 BHK,3,3-5 years,Fully Furnished,1 Covered,6985000,4778
+Kolhapur,Nagala Park,Bungalow / Villa,2904,3 BHK,3,1-3 years,Fully Furnished,2 Covered,24285000,8363
+Satara,Sadar Bazar,Bungalow / Villa,2705,5+ BHK,5,New (0-1 yrs),Unfurnished,2 Covered,13050000,4824
+Kolhapur,Shahupuri,Bungalow / Villa,2057,3 BHK,3,10+ years,Unfurnished,2 Covered,14525000,7061
+Pune,Kothrud,Commercial Space,1356,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,22180000,16357
+Kolhapur,Nagala Park,Row House,1145,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,8115000,7087
+Kolhapur,Ruikar Colony,Commercial Space,1173,Commercial,1,5-10 years,Unfurnished,Customer Parking,7330000,6249
+Kolhapur,Kalamba,Bungalow / Villa,3478,4 BHK,4,5-10 years,Unfurnished,2 Covered,13965000,4015
+Sangli,Vishrambag,Residential Plot,1919,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5045000,2629
+Kolhapur,Kasba Bawada,Commercial Space,1551,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10070000,6493
+Kolhapur,Shahupuri,Bungalow / Villa,1808,3 BHK,3,3-5 years,Fully Furnished,2 Covered,16505000,9129
+Kolhapur,Kalamba,Row House,1100,2 BHK,2,10+ years,Semi-Furnished,1 Covered,3905000,3550
+Kolhapur,Kalamba,Residential Plot,1865,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4155000,2228
+Sangli,Gaonbhag,Row House,1279,3 BHK,3,5-10 years,Fully Furnished,Open Parking,5280000,4128
+Kolhapur,Ruikar Colony,Flat / Apartment,1590,3 BHK,3,1-3 years,Fully Furnished,Open Parking,8360000,5258
+Sangli,Vishrambag,Residential Plot,1861,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4490000,2413
+Kolhapur,Kalamba,Commercial Space,1600,Commercial,1,10+ years,Unfurnished,Customer Parking,7005000,4378
+Kolhapur,Kalamba,Row House,1404,3 BHK,3,10+ years,Fully Furnished,Open Parking,5390000,3839
+Kolhapur,Tarabai Park,Flat / Apartment,1543,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,9860000,6390
+Sangli,Vishrambag,Bungalow / Villa,3471,4 BHK,4,New (0-1 yrs),Unfurnished,2 Covered,17240000,4967
+Kolhapur,Kalamba,Row House,1470,3 BHK,3,1-3 years,Unfurnished,Open Parking,5390000,3667
+Kolhapur,Shahupuri,Residential Plot,1651,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7270000,4403
+Kolhapur,Nagala Park,Flat / Apartment,1343,3 BHK,3,3-5 years,Unfurnished,Open Parking,6895000,5134
+Kolhapur,Shahupuri,Flat / Apartment,893,2 BHK,2,New (0-1 yrs),Semi-Furnished,Open Parking,5670000,6349
+Kolhapur,New Shahupuri,Commercial Space,1777,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,13520000,7608
+Kolhapur,Tarabai Park,Bungalow / Villa,2869,3 BHK,3,10+ years,Semi-Furnished,2 Covered,19310000,6731
+Satara,Sadar Bazar,Row House,1469,3 BHK,3,3-5 years,Semi-Furnished,Open Parking,6035000,4108
+Satara,Sadar Bazar,Residential Plot,1434,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3610000,2517
+Kolhapur,Tarabai Park,Flat / Apartment,1055,2 BHK,2,1-3 years,Fully Furnished,1 Covered,7030000,6664
+Kolhapur,Nagala Park,Row House,1093,2 BHK,2,5-10 years,Fully Furnished,1 Covered,6490000,5938
+Sangli,Vishrambag,Row House,603,1 BHK,1,5-10 years,Fully Furnished,1 Covered,3040000,5041
+Kolhapur,Ruikar Colony,Commercial Space,1375,Commercial,1,5-10 years,Unfurnished,Customer Parking,8425000,6127
+Kolhapur,Shahupuri,Commercial Space,578,Commercial,1,10+ years,Semi-Furnished,Customer Parking,5235000,9057
+Kolhapur,Tarabai Park,Commercial Space,1757,Commercial,1,1-3 years,Unfurnished,Customer Parking,15050000,8566
+Kolhapur,Tarabai Park,Commercial Space,459,Commercial,1,3-5 years,Unfurnished,Customer Parking,4330000,9434
+Kolhapur,Kasba Bawada,Commercial Space,1773,Commercial,1,1-3 years,Unfurnished,Customer Parking,11220000,6328
+Kolhapur,Ruikar Colony,Bungalow / Villa,3708,5+ BHK,5,New (0-1 yrs),Fully Furnished,2 Covered,25315000,6827
+Satara,Sadar Bazar,Bungalow / Villa,2257,4 BHK,4,3-5 years,Unfurnished,2 Covered,8730000,3868
+Kolhapur,Nagala Park,Flat / Apartment,1438,3 BHK,3,3-5 years,Unfurnished,Open Parking,7635000,5309
+Kolhapur,Nagala Park,Commercial Space,1267,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,12085000,9538
+Pune,Kothrud,Commercial Space,418,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,6075000,14533
+Kolhapur,Nagala Park,Commercial Space,1792,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,16635000,9283
+Kolhapur,Ruikar Colony,Row House,1602,3 BHK,3,3-5 years,Unfurnished,Open Parking,8050000,5025
+Kolhapur,Kalamba,Flat / Apartment,928,2 BHK,2,1-3 years,Fully Furnished,1 Covered,3455000,3723
+Satara,Sadar Bazar,Row House,1331,3 BHK,3,10+ years,Unfurnished,Open Parking,4205000,3159
+Kolhapur,Ruikar Colony,Commercial Space,1200,Commercial,1,10+ years,Unfurnished,Customer Parking,7220000,6017
+Pune,Hinjewadi,Flat / Apartment,602,1 BHK,1,New (0-1 yrs),Fully Furnished,Open Parking,5490000,9120
+Kolhapur,New Shahupuri,Commercial Space,996,Commercial,1,1-3 years,Unfurnished,Customer Parking,7870000,7902
+Kolhapur,Rajarampuri,Row House,1544,3 BHK,3,1-3 years,Unfurnished,Open Parking,8395000,5437
+Kolhapur,Rajarampuri,Flat / Apartment,1092,2 BHK,2,New (0-1 yrs),Unfurnished,1 Covered,5595000,5124
+Kolhapur,Shahupuri,Commercial Space,901,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,9010000,10000
+Kolhapur,Shahupuri,Commercial Space,1773,Commercial,1,5-10 years,Unfurnished,Customer Parking,15950000,8996
+Sangli,Vishrambag,Flat / Apartment,541,1 BHK,1,5-10 years,Unfurnished,1 Covered,1815000,3355
+Satara,Sadar Bazar,Flat / Apartment,1342,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,4525000,3372
+Kolhapur,Tarabai Park,Residential Plot,1957,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7715000,3942
+Kolhapur,New Shahupuri,Flat / Apartment,1549,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,10195000,6582
+Kolhapur,Shahupuri,Flat / Apartment,1478,3 BHK,3,New (0-1 yrs),Semi-Furnished,1 Covered,9775000,6614
+Kolhapur,Kasba Bawada,Flat / Apartment,551,1 BHK,1,3-5 years,Fully Furnished,Open Parking,2360000,4283
+Kolhapur,Nagala Park,Row House,652,1 BHK,1,10+ years,Semi-Furnished,Open Parking,3270000,5015
+Sangli,Vishrambag,Flat / Apartment,1272,3 BHK,3,New (0-1 yrs),Unfurnished,1 Covered,4960000,3899
+Pune,Baner,Residential Plot,2670,Plot,0,New (0-1 yrs),Unfurnished,Roadside,14510000,5434
+Kolhapur,Tarabai Park,Residential Plot,2244,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8330000,3712
+Satara,Sadar Bazar,Flat / Apartment,1067,2 BHK,2,1-3 years,Fully Furnished,1 Covered,4170000,3908
+Kolhapur,Nagala Park,Row House,1586,3 BHK,3,10+ years,Fully Furnished,1 Covered,9220000,5813
+Kolhapur,Kalamba,Commercial Space,453,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,2415000,5331
+Kolhapur,Kalamba,Flat / Apartment,895,2 BHK,2,3-5 years,Semi-Furnished,Open Parking,3050000,3408
+Kolhapur,Rajarampuri,Flat / Apartment,963,2 BHK,2,New (0-1 yrs),Semi-Furnished,1 Covered,4925000,5114
+Satara,Camp,Residential Plot,2629,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7490000,2849
+Kolhapur,Tarabai Park,Flat / Apartment,601,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,4045000,6730
+Satara,Sadar Bazar,Residential Plot,1722,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3810000,2213
+Kolhapur,Shahupuri,Bungalow / Villa,2092,4 BHK,4,3-5 years,Fully Furnished,2 Covered,17230000,8236
+Kolhapur,Ruikar Colony,Bungalow / Villa,3188,5+ BHK,5,5-10 years,Semi-Furnished,2 Covered,15885000,4983
+Kolhapur,New Shahupuri,Residential Plot,2374,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8105000,3414
+Kolhapur,Nagala Park,Row House,1294,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,7800000,6028
+Kolhapur,Nagala Park,Flat / Apartment,667,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,3875000,5810
+Kolhapur,Kalamba,Residential Plot,1758,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4175000,2375
+Kolhapur,Kalamba,Flat / Apartment,1347,3 BHK,3,New (0-1 yrs),Fully Furnished,Open Parking,5950000,4417
+Kolhapur,Rajarampuri,Residential Plot,3037,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9415000,3100
+Pune,Baner,Flat / Apartment,918,2 BHK,2,3-5 years,Fully Furnished,1 Covered,8830000,9619
+Kolhapur,Tarabai Park,Row House,1377,3 BHK,3,New (0-1 yrs),Fully Furnished,Open Parking,10435000,7578
+Kolhapur,Rajarampuri,Residential Plot,2812,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8985000,3195
+Kolhapur,New Shahupuri,Residential Plot,3199,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9950000,3110
+Kolhapur,Ruikar Colony,Row House,904,2 BHK,2,3-5 years,Unfurnished,1 Covered,4155000,4596
+Kolhapur,New Shahupuri,Bungalow / Villa,1973,5+ BHK,5,1-3 years,Fully Furnished,2 Covered,13990000,7091
+Kolhapur,Shahupuri,Row House,640,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,4680000,7312
+Kolhapur,Kasba Bawada,Flat / Apartment,1074,2 BHK,2,1-3 years,Unfurnished,Open Parking,3935000,3664
+Pune,Kothrud,Bungalow / Villa,2383,3 BHK,3,5-10 years,Unfurnished,2 Covered,24845000,10426
+Pune,Baner,Commercial Space,1762,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,27205000,15440
+Kolhapur,Shahupuri,Row House,1106,2 BHK,2,5-10 years,Fully Furnished,1 Covered,7840000,7089
+Pune,Baner,Row House,1256,3 BHK,3,1-3 years,Fully Furnished,1 Covered,15320000,12197
+Kolhapur,Rajarampuri,Commercial Space,1383,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,10785000,7798
+Kolhapur,Shahupuri,Residential Plot,1965,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7930000,4036
+Kolhapur,Kasba Bawada,Bungalow / Villa,3164,4 BHK,4,5-10 years,Unfurnished,2 Covered,12620000,3989
+Kolhapur,Shahupuri,Bungalow / Villa,3550,5+ BHK,5,1-3 years,Fully Furnished,2 Covered,30325000,8542
+Kolhapur,Kasba Bawada,Bungalow / Villa,3702,3 BHK,3,New (0-1 yrs),Semi-Furnished,2 Covered,20315000,5488
+Satara,Sadar Bazar,Residential Plot,2455,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6085000,2479
+Kolhapur,Ruikar Colony,Commercial Space,1381,Commercial,1,10+ years,Unfurnished,Customer Parking,7995000,5789
+Kolhapur,Kasba Bawada,Row House,1029,2 BHK,2,5-10 years,Fully Furnished,1 Covered,4625000,4495
+Kolhapur,Rajarampuri,Flat / Apartment,1631,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,8385000,5141
+Kolhapur,Kalamba,Bungalow / Villa,2316,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,9755000,4212
+Pune,Wakad,Row House,1435,3 BHK,3,10+ years,Fully Furnished,Open Parking,11765000,8199
+Kolhapur,Kalamba,Flat / Apartment,553,1 BHK,1,10+ years,Fully Furnished,1 Covered,1645000,2975
+Pune,Baner,Commercial Space,602,Commercial,1,10+ years,Unfurnished,Customer Parking,7030000,11678
+Pune,Baner,Flat / Apartment,569,1 BHK,1,10+ years,Semi-Furnished,Open Parking,4670000,8207
+Satara,Camp,Commercial Space,538,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,3525000,6552
+Kolhapur,Rajarampuri,Bungalow / Villa,3027,4 BHK,4,1-3 years,Fully Furnished,2 Covered,19770000,6531
+Kolhapur,Nagala Park,Commercial Space,1413,Commercial,1,1-3 years,Unfurnished,Customer Parking,12190000,8627
+Kolhapur,Kalamba,Commercial Space,1643,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,8805000,5359
+Kolhapur,Rajarampuri,Residential Plot,3065,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10235000,3339
+Kolhapur,Kasba Bawada,Bungalow / Villa,2406,5+ BHK,5,10+ years,Semi-Furnished,2 Covered,9135000,3797
+Kolhapur,Nagala Park,Row House,557,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,3955000,7101
+Kolhapur,Nagala Park,Bungalow / Villa,2894,3 BHK,3,3-5 years,Unfurnished,2 Covered,19205000,6636
+Kolhapur,Tarabai Park,Residential Plot,2281,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8990000,3941
+Sangli,Gaonbhag,Flat / Apartment,1255,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,4675000,3725
+Kolhapur,Tarabai Park,Commercial Space,1739,Commercial,1,10+ years,Semi-Furnished,Customer Parking,14155000,8140
+Kolhapur,Ruikar Colony,Row House,668,1 BHK,1,5-10 years,Fully Furnished,1 Covered,3360000,5030
+Sangli,Vishrambag,Commercial Space,591,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,4125000,6980
+Pune,Hinjewadi,Bungalow / Villa,3126,4 BHK,4,3-5 years,Unfurnished,2 Covered,26460000,8464
+Pune,Kothrud,Bungalow / Villa,1947,4 BHK,4,5-10 years,Unfurnished,2 Covered,21680000,11135
+Kolhapur,Shahupuri,Flat / Apartment,1301,3 BHK,3,5-10 years,Semi-Furnished,1 Covered,7570000,5819
+Kolhapur,Shahupuri,Bungalow / Villa,3377,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,26245000,7772
+Kolhapur,Tarabai Park,Residential Plot,2586,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10910000,4219
+Kolhapur,New Shahupuri,Residential Plot,3019,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9570000,3170
+Kolhapur,Nagala Park,Flat / Apartment,1604,3 BHK,3,10+ years,Semi-Furnished,1 Covered,7145000,4454
+Kolhapur,Kasba Bawada,Flat / Apartment,1462,3 BHK,3,New (0-1 yrs),Unfurnished,1 Covered,5055000,3458
+Kolhapur,Ruikar Colony,Row House,618,1 BHK,1,New (0-1 yrs),Fully Furnished,Open Parking,3565000,5769
+Kolhapur,Kasba Bawada,Row House,677,1 BHK,1,New (0-1 yrs),Semi-Furnished,Open Parking,3050000,4505
+Kolhapur,Shahupuri,Commercial Space,1486,Commercial,1,10+ years,Semi-Furnished,Customer Parking,12790000,8607
+Kolhapur,Kasba Bawada,Residential Plot,2375,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6160000,2594
+Kolhapur,New Shahupuri,Row House,889,2 BHK,2,1-3 years,Unfurnished,1 Covered,4765000,5360
+Kolhapur,New Shahupuri,Flat / Apartment,667,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,3210000,4813
+Kolhapur,Kalamba,Row House,1103,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,3950000,3581
+Pune,Hinjewadi,Commercial Space,1525,Commercial,1,10+ years,Semi-Furnished,Customer Parking,16495000,10816
+Kolhapur,Nagala Park,Commercial Space,571,Commercial,1,10+ years,Semi-Furnished,Customer Parking,4520000,7916
+Pune,Kothrud,Bungalow / Villa,2540,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,29675000,11683
+Kolhapur,Rajarampuri,Row House,921,2 BHK,2,5-10 years,Semi-Furnished,1 Covered,5135000,5575
+Pune,Baner,Bungalow / Villa,1914,5+ BHK,5,New (0-1 yrs),Unfurnished,2 Covered,19750000,10319
+Kolhapur,Kalamba,Row House,547,1 BHK,1,10+ years,Fully Furnished,1 Covered,2125000,3885
+Kolhapur,Shahupuri,Row House,540,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,4335000,8028
+Kolhapur,Shahupuri,Commercial Space,686,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,6990000,10190
+Kolhapur,Rajarampuri,Row House,559,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,3075000,5501
+Kolhapur,Kalamba,Commercial Space,1534,Commercial,1,10+ years,Semi-Furnished,Customer Parking,7625000,4971
+Kolhapur,Shahupuri,Row House,653,1 BHK,1,1-3 years,Semi-Furnished,1 Covered,5105000,7818
+Kolhapur,Shahupuri,Residential Plot,1516,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6665000,4396
+Satara,Sadar Bazar,Bungalow / Villa,1911,4 BHK,4,5-10 years,Fully Furnished,2 Covered,8335000,4362
+Kolhapur,Ruikar Colony,Residential Plot,2574,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6715000,2609
+Kolhapur,Tarabai Park,Flat / Apartment,672,1 BHK,1,3-5 years,Unfurnished,1 Covered,3680000,5476
+Pune,Wakad,Flat / Apartment,1539,3 BHK,3,10+ years,Unfurnished,Open Parking,8725000,5669
+Kolhapur,Kasba Bawada,Flat / Apartment,994,2 BHK,2,10+ years,Semi-Furnished,1 Covered,3340000,3360
+Pune,Kothrud,Row House,1107,2 BHK,2,10+ years,Unfurnished,1 Covered,8505000,7683
+Kolhapur,Rajarampuri,Row House,558,1 BHK,1,5-10 years,Fully Furnished,1 Covered,3170000,5681
+Pune,Baner,Bungalow / Villa,3773,5+ BHK,5,10+ years,Fully Furnished,2 Covered,41045000,10879
+Satara,Camp,Row House,1034,2 BHK,2,5-10 years,Fully Furnished,1 Covered,4670000,4516
+Kolhapur,Shahupuri,Residential Plot,3237,Plot,0,New (0-1 yrs),Unfurnished,Roadside,12940000,3998
+Kolhapur,Kasba Bawada,Residential Plot,1557,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3945000,2534
+Kolhapur,Kasba Bawada,Bungalow / Villa,1939,4 BHK,4,3-5 years,Fully Furnished,2 Covered,9805000,5057
+Kolhapur,New Shahupuri,Row House,981,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,6150000,6269
+Kolhapur,Kasba Bawada,Commercial Space,1237,Commercial,1,5-10 years,Unfurnished,Customer Parking,6695000,5412
+Kolhapur,Ruikar Colony,Row House,625,1 BHK,1,5-10 years,Fully Furnished,Open Parking,3265000,5224
+Kolhapur,Nagala Park,Residential Plot,1232,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4280000,3474
+Kolhapur,Shahupuri,Residential Plot,2835,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10725000,3783
+Kolhapur,Ruikar Colony,Commercial Space,1359,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,9545000,7024
+Kolhapur,Kalamba,Commercial Space,808,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,4110000,5087
+Satara,Camp,Commercial Space,634,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,3545000,5591
+Pune,Baner,Row House,1266,3 BHK,3,5-10 years,Fully Furnished,1 Covered,12915000,10201
+Pune,Kothrud,Bungalow / Villa,3577,3 BHK,3,5-10 years,Fully Furnished,2 Covered,40425000,11301
+Kolhapur,Shahupuri,Flat / Apartment,1057,2 BHK,2,3-5 years,Unfurnished,Open Parking,6535000,6183
+Sangli,Vishrambag,Flat / Apartment,629,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,2505000,3983
+Kolhapur,New Shahupuri,Residential Plot,1858,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6620000,3563
+Satara,Camp,Residential Plot,2013,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4985000,2476
+Kolhapur,Shahupuri,Row House,1625,3 BHK,3,3-5 years,Fully Furnished,1 Covered,12380000,7618
+Satara,Sadar Bazar,Flat / Apartment,1458,3 BHK,3,10+ years,Semi-Furnished,1 Covered,4720000,3237
+Satara,Camp,Flat / Apartment,568,1 BHK,1,10+ years,Semi-Furnished,1 Covered,1935000,3407
+Kolhapur,Nagala Park,Residential Plot,1258,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4545000,3613
+Kolhapur,Kasba Bawada,Residential Plot,1710,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4535000,2652
+Kolhapur,Kalamba,Row House,1127,2 BHK,2,10+ years,Semi-Furnished,Open Parking,3665000,3252
+Kolhapur,Ruikar Colony,Bungalow / Villa,2932,5+ BHK,5,10+ years,Unfurnished,2 Covered,13015000,4439
+Satara,Sadar Bazar,Residential Plot,1606,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3695000,2301
+Kolhapur,Rajarampuri,Residential Plot,2884,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8690000,3013
+Kolhapur,New Shahupuri,Residential Plot,1333,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4665000,3500
+Kolhapur,Nagala Park,Commercial Space,1529,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,14285000,9343
+Sangli,Gaonbhag,Commercial Space,1720,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,11735000,6823
+Kolhapur,Kasba Bawada,Row House,1062,2 BHK,2,1-3 years,Fully Furnished,1 Covered,5065000,4769
+Kolhapur,Ruikar Colony,Residential Plot,2500,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6990000,2796
+Kolhapur,Kalamba,Bungalow / Villa,2938,4 BHK,4,10+ years,Unfurnished,2 Covered,10645000,3623
+Satara,Camp,Commercial Space,755,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,4945000,6550
+Kolhapur,Shahupuri,Residential Plot,1684,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7840000,4656
+Sangli,Vishrambag,Row House,543,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,2350000,4328
+Kolhapur,Rajarampuri,Residential Plot,3426,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10325000,3014
+Kolhapur,Shahupuri,Commercial Space,1699,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,18065000,10633
+Kolhapur,Nagala Park,Residential Plot,2204,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8485000,3850
+Sangli,Vishrambag,Row House,556,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,2845000,5117
+Kolhapur,Tarabai Park,Bungalow / Villa,2378,4 BHK,4,New (0-1 yrs),Unfurnished,2 Covered,16565000,6966
+Kolhapur,Nagala Park,Commercial Space,606,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,5545000,9150
+Kolhapur,Nagala Park,Commercial Space,1168,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,10050000,8604
+Kolhapur,Shahupuri,Residential Plot,1328,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5415000,4078
+Satara,Camp,Bungalow / Villa,2868,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,15135000,5277
+Kolhapur,Shahupuri,Bungalow / Villa,3575,4 BHK,4,1-3 years,Unfurnished,2 Covered,24855000,6952
+Kolhapur,Shahupuri,Row House,1096,2 BHK,2,New (0-1 yrs),Unfurnished,Open Parking,8635000,7879
+Kolhapur,New Shahupuri,Commercial Space,1449,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,11870000,8192
+Sangli,Gaonbhag,Flat / Apartment,1642,3 BHK,3,3-5 years,Fully Furnished,1 Covered,6740000,4105
+Kolhapur,New Shahupuri,Commercial Space,1621,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,13665000,8430
+Kolhapur,Nagala Park,Residential Plot,2645,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9625000,3639
+Satara,Camp,Flat / Apartment,1379,3 BHK,3,5-10 years,Fully Furnished,Open Parking,5815000,4217
+Kolhapur,Shahupuri,Row House,945,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,6980000,7386
+Kolhapur,Ruikar Colony,Flat / Apartment,601,1 BHK,1,New (0-1 yrs),Fully Furnished,Open Parking,3000000,4992
+Pune,Kothrud,Commercial Space,980,Commercial,1,10+ years,Unfurnished,Customer Parking,10830000,11051
+Kolhapur,Tarabai Park,Residential Plot,2927,Plot,0,New (0-1 yrs),Unfurnished,Roadside,12050000,4117
+Kolhapur,Ruikar Colony,Bungalow / Villa,2203,3 BHK,3,5-10 years,Semi-Furnished,2 Covered,11080000,5030
+Kolhapur,Tarabai Park,Commercial Space,750,Commercial,1,10+ years,Semi-Furnished,Customer Parking,5945000,7927
+Kolhapur,Rajarampuri,Residential Plot,1219,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3900000,3199
+Satara,Camp,Residential Plot,3360,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7985000,2376
+Kolhapur,New Shahupuri,Flat / Apartment,1004,2 BHK,2,3-5 years,Semi-Furnished,Open Parking,5050000,5030
+Satara,Camp,Commercial Space,1011,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,5920000,5856
+Kolhapur,Rajarampuri,Bungalow / Villa,1897,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,11870000,6257
+Pune,Baner,Flat / Apartment,614,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,6335000,10318
+Kolhapur,Rajarampuri,Row House,587,1 BHK,1,10+ years,Semi-Furnished,Open Parking,2760000,4702
+Satara,Camp,Bungalow / Villa,2453,3 BHK,3,5-10 years,Fully Furnished,2 Covered,12990000,5296
+Kolhapur,Nagala Park,Residential Plot,3157,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11740000,3719
+Kolhapur,New Shahupuri,Bungalow / Villa,1988,4 BHK,4,New (0-1 yrs),Semi-Furnished,2 Covered,13930000,7007
+Pune,Kothrud,Flat / Apartment,880,2 BHK,2,New (0-1 yrs),Unfurnished,1 Covered,8595000,9767
+Kolhapur,Tarabai Park,Row House,671,1 BHK,1,10+ years,Fully Furnished,Open Parking,4525000,6744
+Pune,Kothrud,Bungalow / Villa,2248,4 BHK,4,5-10 years,Semi-Furnished,2 Covered,26025000,11577
+Pune,Kothrud,Row House,934,2 BHK,2,3-5 years,Fully Furnished,1 Covered,9960000,10664
+Kolhapur,Tarabai Park,Bungalow / Villa,1833,4 BHK,4,3-5 years,Unfurnished,2 Covered,11680000,6372
+Kolhapur,Ruikar Colony,Row House,660,1 BHK,1,3-5 years,Unfurnished,Open Parking,2850000,4318
+Kolhapur,Ruikar Colony,Flat / Apartment,989,2 BHK,2,New (0-1 yrs),Semi-Furnished,1 Covered,5035000,5091
+Pune,Wakad,Bungalow / Villa,2624,3 BHK,3,3-5 years,Fully Furnished,2 Covered,30080000,11463
+Kolhapur,Tarabai Park,Flat / Apartment,1377,3 BHK,3,1-3 years,Unfurnished,1 Covered,7585000,5508
+Kolhapur,Nagala Park,Flat / Apartment,1301,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,7320000,5626
+Kolhapur,Kasba Bawada,Commercial Space,821,Commercial,1,1-3 years,Unfurnished,Customer Parking,4950000,6029
+Sangli,Vishrambag,Flat / Apartment,648,1 BHK,1,10+ years,Fully Furnished,Open Parking,2545000,3927
+Pune,Wakad,Flat / Apartment,567,1 BHK,1,5-10 years,Semi-Furnished,1 Covered,3970000,7002
+Kolhapur,Rajarampuri,Bungalow / Villa,3795,4 BHK,4,1-3 years,Unfurnished,2 Covered,24400000,6430
+Kolhapur,Ruikar Colony,Commercial Space,1594,Commercial,1,5-10 years,Unfurnished,Customer Parking,9560000,5997
+Kolhapur,Rajarampuri,Residential Plot,2390,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7420000,3105
+Kolhapur,Shahupuri,Flat / Apartment,597,1 BHK,1,3-5 years,Fully Furnished,Open Parking,4475000,7496
+Sangli,Gaonbhag,Row House,1084,2 BHK,2,3-5 years,Unfurnished,Open Parking,4405000,4064
+Satara,Camp,Row House,1515,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,8330000,5498
+Pune,Wakad,Commercial Space,463,Commercial,1,10+ years,Unfurnished,Customer Parking,4775000,10313
+Pune,Hinjewadi,Flat / Apartment,1128,2 BHK,2,10+ years,Semi-Furnished,1 Covered,7320000,6489
+Kolhapur,Ruikar Colony,Commercial Space,1606,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,11025000,6865
+Kolhapur,Ruikar Colony,Residential Plot,1703,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5125000,3009
+Kolhapur,Ruikar Colony,Row House,522,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,2830000,5421
+Pune,Wakad,Commercial Space,990,Commercial,1,3-5 years,Unfurnished,Customer Parking,10735000,10843
+Kolhapur,Tarabai Park,Flat / Apartment,1006,2 BHK,2,5-10 years,Unfurnished,Open Parking,5545000,5512
+Kolhapur,Shahupuri,Row House,1107,2 BHK,2,10+ years,Fully Furnished,1 Covered,6970000,6296
+Kolhapur,Nagala Park,Commercial Space,1598,Commercial,1,3-5 years,Unfurnished,Customer Parking,11980000,7497
+Pune,Hinjewadi,Commercial Space,1217,Commercial,1,3-5 years,Unfurnished,Customer Parking,13415000,11023
+Kolhapur,Kalamba,Row House,1321,3 BHK,3,1-3 years,Fully Furnished,Open Parking,5435000,4114
+Kolhapur,Kasba Bawada,Flat / Apartment,1140,2 BHK,2,5-10 years,Fully Furnished,1 Covered,4605000,4039
+Kolhapur,Shahupuri,Residential Plot,3010,Plot,0,New (0-1 yrs),Unfurnished,Roadside,12625000,4194
+Sangli,Gaonbhag,Row House,1088,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,4130000,3796
+Kolhapur,Kalamba,Flat / Apartment,677,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,2340000,3456
+Sangli,Vishrambag,Commercial Space,657,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,5015000,7633
+Satara,Camp,Flat / Apartment,589,1 BHK,1,New (0-1 yrs),Fully Furnished,Open Parking,2655000,4508
+Kolhapur,Ruikar Colony,Flat / Apartment,669,1 BHK,1,10+ years,Fully Furnished,1 Covered,2900000,4335
+Kolhapur,New Shahupuri,Bungalow / Villa,2257,5+ BHK,5,1-3 years,Fully Furnished,2 Covered,16305000,7224
+Kolhapur,New Shahupuri,Residential Plot,2022,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6220000,3076
+Kolhapur,Tarabai Park,Residential Plot,1596,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5825000,3650
+Kolhapur,New Shahupuri,Commercial Space,513,Commercial,1,3-5 years,Unfurnished,Customer Parking,3945000,7690
+Kolhapur,Nagala Park,Residential Plot,2266,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8760000,3866
+Kolhapur,Tarabai Park,Commercial Space,699,Commercial,1,1-3 years,Unfurnished,Customer Parking,6225000,8906
+Pune,Baner,Commercial Space,1383,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,20230000,14628
+Kolhapur,Ruikar Colony,Row House,1047,2 BHK,2,New (0-1 yrs),Fully Furnished,Open Parking,6315000,6032
+Kolhapur,Kasba Bawada,Commercial Space,646,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,4535000,7020
+Kolhapur,New Shahupuri,Flat / Apartment,921,2 BHK,2,5-10 years,Semi-Furnished,Open Parking,4310000,4680
+Kolhapur,Nagala Park,Row House,1518,3 BHK,3,10+ years,Semi-Furnished,1 Covered,7710000,5079
+Kolhapur,Ruikar Colony,Commercial Space,686,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,4755000,6931
+Satara,Sadar Bazar,Commercial Space,1640,Commercial,1,10+ years,Unfurnished,Customer Parking,8125000,4954
+Sangli,Vishrambag,Row House,1547,3 BHK,3,10+ years,Semi-Furnished,Open Parking,5570000,3601
+Pune,Baner,Flat / Apartment,1304,3 BHK,3,5-10 years,Semi-Furnished,Open Parking,10850000,8321
+Pune,Kothrud,Bungalow / Villa,3291,4 BHK,4,New (0-1 yrs),Semi-Furnished,2 Covered,39010000,11854
+Kolhapur,Tarabai Park,Commercial Space,1166,Commercial,1,1-3 years,Unfurnished,Customer Parking,10135000,8692
+Kolhapur,Shahupuri,Residential Plot,3479,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13715000,3942
+Kolhapur,Kasba Bawada,Bungalow / Villa,2212,5+ BHK,5,5-10 years,Unfurnished,2 Covered,9985000,4514
+Kolhapur,Rajarampuri,Flat / Apartment,528,1 BHK,1,New (0-1 yrs),Unfurnished,Open Parking,2795000,5294
+Kolhapur,Tarabai Park,Row House,655,1 BHK,1,1-3 years,Semi-Furnished,1 Covered,4780000,7298
+Kolhapur,Ruikar Colony,Residential Plot,3488,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9785000,2805
+Kolhapur,Kalamba,Flat / Apartment,1290,3 BHK,3,10+ years,Unfurnished,Open Parking,3230000,2504
+Kolhapur,Ruikar Colony,Flat / Apartment,594,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,2380000,4007
+Kolhapur,Kasba Bawada,Flat / Apartment,1544,3 BHK,3,10+ years,Unfurnished,Open Parking,4850000,3141
+Kolhapur,Tarabai Park,Residential Plot,3129,Plot,0,New (0-1 yrs),Unfurnished,Roadside,13600000,4346
+Kolhapur,Rajarampuri,Flat / Apartment,1065,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,5705000,5357
+Kolhapur,Ruikar Colony,Flat / Apartment,646,1 BHK,1,10+ years,Unfurnished,1 Covered,2355000,3646
+Kolhapur,New Shahupuri,Bungalow / Villa,2354,5+ BHK,5,New (0-1 yrs),Unfurnished,2 Covered,14180000,6024
+Kolhapur,Ruikar Colony,Commercial Space,1378,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,9730000,7061
+Kolhapur,Nagala Park,Residential Plot,2753,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10435000,3790
+Kolhapur,New Shahupuri,Flat / Apartment,1043,2 BHK,2,1-3 years,Fully Furnished,Open Parking,6420000,6155
+Kolhapur,New Shahupuri,Flat / Apartment,1438,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,8115000,5643
+Kolhapur,Tarabai Park,Residential Plot,1241,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4590000,3699
+Kolhapur,Rajarampuri,Bungalow / Villa,3464,3 BHK,3,New (0-1 yrs),Unfurnished,2 Covered,20075000,5795
+Kolhapur,Ruikar Colony,Row House,1585,3 BHK,3,3-5 years,Unfurnished,1 Covered,7650000,4826
+Kolhapur,Tarabai Park,Row House,1355,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,9210000,6797
+Sangli,Vishrambag,Residential Plot,2295,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6285000,2739
+Kolhapur,Rajarampuri,Row House,1098,2 BHK,2,New (0-1 yrs),Semi-Furnished,1 Covered,6395000,5824
+Kolhapur,Kasba Bawada,Residential Plot,2063,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4830000,2341
+Pune,Kothrud,Bungalow / Villa,3230,4 BHK,4,5-10 years,Fully Furnished,2 Covered,34540000,10693
+Sangli,Gaonbhag,Residential Plot,2773,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6975000,2515
+Kolhapur,Kasba Bawada,Residential Plot,2772,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6975000,2516
+Kolhapur,New Shahupuri,Flat / Apartment,572,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,3070000,5367
+Kolhapur,Ruikar Colony,Flat / Apartment,1636,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,7660000,4682
+Satara,Sadar Bazar,Flat / Apartment,661,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,2415000,3654
+Kolhapur,Kasba Bawada,Bungalow / Villa,3766,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,18485000,4908
+Kolhapur,Kasba Bawada,Flat / Apartment,658,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,2360000,3587
+Kolhapur,Kasba Bawada,Residential Plot,1250,Plot,0,New (0-1 yrs),Unfurnished,Roadside,2910000,2328
+Sangli,Vishrambag,Commercial Space,1347,Commercial,1,5-10 years,Unfurnished,Customer Parking,7135000,5297
+Satara,Camp,Commercial Space,519,Commercial,1,3-5 years,Unfurnished,Customer Parking,3205000,6175
+Kolhapur,Shahupuri,Row House,982,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,6865000,6991
+Kolhapur,Rajarampuri,Bungalow / Villa,2034,5+ BHK,5,1-3 years,Unfurnished,2 Covered,12830000,6308
+Kolhapur,Ruikar Colony,Flat / Apartment,1617,3 BHK,3,New (0-1 yrs),Unfurnished,Open Parking,6745000,4171
+Sangli,Vishrambag,Residential Plot,2161,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5690000,2633
+Kolhapur,Tarabai Park,Residential Plot,1517,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5525000,3642
+Kolhapur,Kalamba,Flat / Apartment,1468,3 BHK,3,1-3 years,Semi-Furnished,1 Covered,5395000,3675
+Kolhapur,Kalamba,Row House,1000,2 BHK,2,New (0-1 yrs),Fully Furnished,1 Covered,4455000,4455
+Kolhapur,Tarabai Park,Residential Plot,2066,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8380000,4056
+Sangli,Vishrambag,Commercial Space,1593,Commercial,1,1-3 years,Unfurnished,Customer Parking,10550000,6623
+Kolhapur,Tarabai Park,Bungalow / Villa,2957,5+ BHK,5,10+ years,Fully Furnished,2 Covered,21250000,7186
+Kolhapur,New Shahupuri,Residential Plot,3331,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11180000,3356
+Kolhapur,Kasba Bawada,Bungalow / Villa,2473,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,12650000,5115
+Pune,Hinjewadi,Commercial Space,1141,Commercial,1,3-5 years,Unfurnished,Customer Parking,12750000,11174
+Kolhapur,New Shahupuri,Residential Plot,2143,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7480000,3490
+Kolhapur,Shahupuri,Residential Plot,2203,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9655000,4383
+Sangli,Gaonbhag,Row House,910,2 BHK,2,5-10 years,Unfurnished,Open Parking,3660000,4022
+Kolhapur,Nagala Park,Bungalow / Villa,3594,4 BHK,4,1-3 years,Unfurnished,2 Covered,22170000,6169
+Satara,Camp,Bungalow / Villa,3580,3 BHK,3,New (0-1 yrs),Semi-Furnished,2 Covered,19330000,5399
+Kolhapur,Kalamba,Commercial Space,1125,Commercial,1,5-10 years,Unfurnished,Customer Parking,5715000,5080
+Kolhapur,Ruikar Colony,Row House,1561,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,8620000,5522
+Kolhapur,New Shahupuri,Commercial Space,1691,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,13200000,7806
+Pune,Kothrud,Bungalow / Villa,3634,3 BHK,3,10+ years,Fully Furnished,2 Covered,39675000,10918
+Kolhapur,Ruikar Colony,Commercial Space,761,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,5595000,7352
+Kolhapur,Kalamba,Row House,1046,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,4005000,3829
+Pune,Hinjewadi,Residential Plot,2339,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10920000,4669
+Kolhapur,Tarabai Park,Row House,1099,2 BHK,2,1-3 years,Semi-Furnished,1 Covered,7695000,7002
+Kolhapur,Tarabai Park,Bungalow / Villa,3164,4 BHK,4,New (0-1 yrs),Unfurnished,2 Covered,22675000,7167
+Kolhapur,Shahupuri,Flat / Apartment,1270,3 BHK,3,10+ years,Fully Furnished,1 Covered,6820000,5370
+Sangli,Vishrambag,Row House,1468,3 BHK,3,5-10 years,Fully Furnished,1 Covered,7020000,4782
+Kolhapur,Tarabai Park,Commercial Space,1285,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,11835000,9210
+Kolhapur,Ruikar Colony,Flat / Apartment,1363,3 BHK,3,New (0-1 yrs),Fully Furnished,Open Parking,6735000,4941
+Kolhapur,Tarabai Park,Row House,630,1 BHK,1,10+ years,Unfurnished,Open Parking,3270000,5190
+Kolhapur,Rajarampuri,Bungalow / Villa,2080,5+ BHK,5,1-3 years,Semi-Furnished,2 Covered,13830000,6649
+Kolhapur,New Shahupuri,Bungalow / Villa,3302,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,21695000,6570
+Kolhapur,Nagala Park,Flat / Apartment,884,2 BHK,2,10+ years,Semi-Furnished,1 Covered,4270000,4830
+Kolhapur,Kasba Bawada,Residential Plot,2757,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7520000,2728
+Kolhapur,New Shahupuri,Residential Plot,1937,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6590000,3402
+Satara,Sadar Bazar,Commercial Space,1624,Commercial,1,10+ years,Semi-Furnished,Customer Parking,8030000,4945
+Kolhapur,Kasba Bawada,Commercial Space,1315,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,9160000,6966
+Kolhapur,Ruikar Colony,Flat / Apartment,1053,2 BHK,2,1-3 years,Fully Furnished,Open Parking,5455000,5180
+Kolhapur,Kasba Bawada,Row House,1360,3 BHK,3,New (0-1 yrs),Semi-Furnished,Open Parking,6330000,4654
+Kolhapur,New Shahupuri,Commercial Space,1216,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,10655000,8762
+Kolhapur,Rajarampuri,Row House,1059,2 BHK,2,10+ years,Unfurnished,1 Covered,4670000,4410
+Kolhapur,Ruikar Colony,Bungalow / Villa,3038,5+ BHK,5,New (0-1 yrs),Unfurnished,2 Covered,16400000,5398
+Sangli,Vishrambag,Flat / Apartment,1357,3 BHK,3,10+ years,Semi-Furnished,1 Covered,4760000,3508
+Kolhapur,Nagala Park,Row House,615,1 BHK,1,5-10 years,Semi-Furnished,1 Covered,3705000,6024
+Kolhapur,Rajarampuri,Residential Plot,1619,Plot,0,New (0-1 yrs),Unfurnished,Roadside,5270000,3255
+Kolhapur,Shahupuri,Row House,862,2 BHK,2,1-3 years,Unfurnished,1 Covered,6035000,7001
+Satara,Sadar Bazar,Bungalow / Villa,3475,5+ BHK,5,New (0-1 yrs),Semi-Furnished,2 Covered,15675000,4511
+Satara,Camp,Flat / Apartment,1527,3 BHK,3,1-3 years,Fully Furnished,1 Covered,6805000,4456
+Kolhapur,Kasba Bawada,Row House,1112,2 BHK,2,New (0-1 yrs),Fully Furnished,Open Parking,5495000,4942
+Kolhapur,New Shahupuri,Commercial Space,996,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,8980000,9016
+Kolhapur,New Shahupuri,Row House,1523,3 BHK,3,1-3 years,Fully Furnished,Open Parking,9555000,6274
+Sangli,Vishrambag,Commercial Space,858,Commercial,1,5-10 years,Unfurnished,Customer Parking,4815000,5612
+Kolhapur,Tarabai Park,Row House,923,2 BHK,2,New (0-1 yrs),Fully Furnished,1 Covered,7140000,7736
+Satara,Camp,Flat / Apartment,623,1 BHK,1,5-10 years,Fully Furnished,1 Covered,2400000,3852
+Kolhapur,Kasba Bawada,Row House,529,1 BHK,1,10+ years,Semi-Furnished,Open Parking,1755000,3318
+Kolhapur,New Shahupuri,Residential Plot,3247,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11175000,3442
+Kolhapur,New Shahupuri,Commercial Space,1453,Commercial,1,New (0-1 yrs),Unfurnished,Customer Parking,12340000,8493
+Kolhapur,Rajarampuri,Bungalow / Villa,2864,5+ BHK,5,1-3 years,Unfurnished,2 Covered,16225000,5665
+Kolhapur,Kalamba,Commercial Space,749,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,4620000,6168
+Kolhapur,Tarabai Park,Commercial Space,1002,Commercial,1,10+ years,Semi-Furnished,Customer Parking,8100000,8084
+Kolhapur,Shahupuri,Bungalow / Villa,2394,5+ BHK,5,1-3 years,Fully Furnished,2 Covered,22120000,9240
+Kolhapur,New Shahupuri,Bungalow / Villa,3717,4 BHK,4,1-3 years,Fully Furnished,2 Covered,25890000,6965
+Kolhapur,Ruikar Colony,Commercial Space,767,Commercial,1,5-10 years,Unfurnished,Customer Parking,4585000,5978
+Kolhapur,Nagala Park,Bungalow / Villa,3221,3 BHK,3,5-10 years,Fully Furnished,2 Covered,21225000,6590
+Kolhapur,Shahupuri,Flat / Apartment,1136,2 BHK,2,3-5 years,Unfurnished,1 Covered,6395000,5629
+Satara,Sadar Bazar,Row House,1642,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,6400000,3898
+Kolhapur,Nagala Park,Row House,587,1 BHK,1,New (0-1 yrs),Fully Furnished,1 Covered,4510000,7683
+Kolhapur,Kalamba,Row House,1645,3 BHK,3,10+ years,Fully Furnished,Open Parking,6070000,3690
+Kolhapur,Nagala Park,Bungalow / Villa,1987,5+ BHK,5,1-3 years,Unfurnished,2 Covered,12425000,6253
+Kolhapur,Tarabai Park,Flat / Apartment,650,1 BHK,1,5-10 years,Semi-Furnished,Open Parking,3510000,5400
+Pune,Hinjewadi,Commercial Space,1189,Commercial,1,3-5 years,Semi-Furnished,Customer Parking,14515000,12208
+Kolhapur,Tarabai Park,Residential Plot,2076,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8525000,4106
+Kolhapur,Kasba Bawada,Bungalow / Villa,3520,4 BHK,4,5-10 years,Fully Furnished,2 Covered,18190000,5168
+Kolhapur,Tarabai Park,Residential Plot,2983,Plot,0,New (0-1 yrs),Unfurnished,Roadside,11825000,3964
+Kolhapur,Ruikar Colony,Commercial Space,1772,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,11550000,6518
+Pune,Hinjewadi,Row House,522,1 BHK,1,5-10 years,Unfurnished,Open Parking,3895000,7462
+Kolhapur,Ruikar Colony,Flat / Apartment,979,2 BHK,2,New (0-1 yrs),Fully Furnished,Open Parking,4745000,4847
+Kolhapur,Kalamba,Flat / Apartment,1610,3 BHK,3,3-5 years,Semi-Furnished,1 Covered,6205000,3854
+Satara,Sadar Bazar,Commercial Space,755,Commercial,1,10+ years,Semi-Furnished,Customer Parking,3845000,5093
+Kolhapur,Shahupuri,Bungalow / Villa,3583,3 BHK,3,5-10 years,Unfurnished,2 Covered,22675000,6328
+Kolhapur,Rajarampuri,Row House,659,1 BHK,1,1-3 years,Semi-Furnished,1 Covered,3850000,5842
+Sangli,Vishrambag,Residential Plot,2700,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7345000,2720
+Satara,Camp,Flat / Apartment,648,1 BHK,1,3-5 years,Unfurnished,1 Covered,2290000,3534
+Kolhapur,Nagala Park,Residential Plot,2876,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9860000,3428
+Kolhapur,Kasba Bawada,Row House,1429,3 BHK,3,3-5 years,Unfurnished,Open Parking,6235000,4363
+Kolhapur,New Shahupuri,Flat / Apartment,543,1 BHK,1,New (0-1 yrs),Unfurnished,1 Covered,2795000,5147
+Pune,Kothrud,Bungalow / Villa,3106,4 BHK,4,New (0-1 yrs),Semi-Furnished,2 Covered,43800000,14102
+Kolhapur,Nagala Park,Bungalow / Villa,2435,3 BHK,3,3-5 years,Semi-Furnished,2 Covered,15640000,6423
+Kolhapur,Kalamba,Bungalow / Villa,3510,3 BHK,3,1-3 years,Semi-Furnished,2 Covered,15855000,4517
+Kolhapur,New Shahupuri,Row House,645,1 BHK,1,10+ years,Semi-Furnished,Open Parking,3260000,5054
+Kolhapur,Shahupuri,Flat / Apartment,1447,3 BHK,3,10+ years,Unfurnished,1 Covered,7595000,5249
+Sangli,Vishrambag,Row House,1507,3 BHK,3,3-5 years,Fully Furnished,1 Covered,8095000,5372
+Kolhapur,New Shahupuri,Row House,549,1 BHK,1,1-3 years,Fully Furnished,Open Parking,3395000,6184
+Kolhapur,Kalamba,Residential Plot,1338,Plot,0,New (0-1 yrs),Unfurnished,Roadside,3085000,2306
+Kolhapur,Rajarampuri,Bungalow / Villa,2663,4 BHK,4,3-5 years,Semi-Furnished,2 Covered,17905000,6724
+Kolhapur,Ruikar Colony,Row House,639,1 BHK,1,1-3 years,Fully Furnished,1 Covered,3725000,5829
+Kolhapur,Kalamba,Commercial Space,1369,Commercial,1,3-5 years,Unfurnished,Customer Parking,7235000,5285
+Kolhapur,Kalamba,Row House,579,1 BHK,1,New (0-1 yrs),Fully Furnished,Open Parking,2780000,4801
+Satara,Camp,Bungalow / Villa,2848,3 BHK,3,10+ years,Semi-Furnished,2 Covered,12555000,4408
+Pune,Baner,Row House,543,1 BHK,1,1-3 years,Semi-Furnished,Open Parking,5655000,10414
+Kolhapur,Shahupuri,Bungalow / Villa,3608,3 BHK,3,3-5 years,Semi-Furnished,2 Covered,26275000,7282
+Satara,Camp,Bungalow / Villa,2115,5+ BHK,5,3-5 years,Fully Furnished,2 Covered,10440000,4936
+Kolhapur,New Shahupuri,Residential Plot,2814,Plot,0,New (0-1 yrs),Unfurnished,Roadside,9845000,3499
+Kolhapur,Kalamba,Commercial Space,897,Commercial,1,5-10 years,Unfurnished,Customer Parking,4035000,4498
+Satara,Sadar Bazar,Row House,1623,3 BHK,3,10+ years,Semi-Furnished,Open Parking,5555000,3423
+Kolhapur,Rajarampuri,Bungalow / Villa,3613,5+ BHK,5,1-3 years,Unfurnished,2 Covered,21110000,5843
+Kolhapur,Rajarampuri,Residential Plot,2830,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8580000,3032
+Kolhapur,Nagala Park,Flat / Apartment,597,1 BHK,1,New (0-1 yrs),Semi-Furnished,Open Parking,3560000,5963
+Kolhapur,Kasba Bawada,Row House,1096,2 BHK,2,3-5 years,Unfurnished,Open Parking,4085000,3727
+Kolhapur,New Shahupuri,Flat / Apartment,901,2 BHK,2,5-10 years,Fully Furnished,1 Covered,4450000,4939
+Kolhapur,Kalamba,Commercial Space,423,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,2335000,5520
+Kolhapur,Kasba Bawada,Flat / Apartment,1480,3 BHK,3,3-5 years,Fully Furnished,Open Parking,6330000,4277
+Kolhapur,Shahupuri,Commercial Space,1488,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,15145000,10178
+Sangli,Vishrambag,Residential Plot,3063,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8195000,2675
+Kolhapur,Tarabai Park,Commercial Space,1342,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,15055000,11218
+Kolhapur,Kalamba,Row House,1401,3 BHK,3,10+ years,Unfurnished,Open Parking,4085000,2916
+Kolhapur,New Shahupuri,Row House,868,2 BHK,2,New (0-1 yrs),Fully Furnished,Open Parking,6055000,6976
+Pune,Baner,Flat / Apartment,1298,3 BHK,3,1-3 years,Unfurnished,Open Parking,11515000,8871
+Kolhapur,New Shahupuri,Residential Plot,2199,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8130000,3697
+Kolhapur,Rajarampuri,Flat / Apartment,1040,2 BHK,2,1-3 years,Unfurnished,1 Covered,4935000,4745
+Sangli,Gaonbhag,Commercial Space,1220,Commercial,1,1-3 years,Unfurnished,Customer Parking,7125000,5840
+Kolhapur,Kalamba,Flat / Apartment,666,1 BHK,1,3-5 years,Semi-Furnished,1 Covered,2115000,3176
+Kolhapur,Kalamba,Row House,1602,3 BHK,3,3-5 years,Unfurnished,1 Covered,6115000,3817
+Sangli,Vishrambag,Commercial Space,824,Commercial,1,5-10 years,Unfurnished,Customer Parking,4995000,6062
+Kolhapur,Ruikar Colony,Flat / Apartment,577,1 BHK,1,3-5 years,Unfurnished,1 Covered,2225000,3856
+Satara,Sadar Bazar,Residential Plot,2546,Plot,0,New (0-1 yrs),Unfurnished,Roadside,6055000,2378
+Kolhapur,Ruikar Colony,Row House,1027,2 BHK,2,1-3 years,Semi-Furnished,Open Parking,5810000,5657
+Kolhapur,Shahupuri,Commercial Space,923,Commercial,1,New (0-1 yrs),Semi-Furnished,Customer Parking,11605000,12573
+Kolhapur,Ruikar Colony,Flat / Apartment,655,1 BHK,1,3-5 years,Semi-Furnished,Open Parking,3135000,4786
+Kolhapur,Shahupuri,Residential Plot,1882,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8030000,4267
+Kolhapur,Rajarampuri,Row House,1630,3 BHK,3,1-3 years,Semi-Furnished,Open Parking,9395000,5764
+Kolhapur,Tarabai Park,Flat / Apartment,961,2 BHK,2,New (0-1 yrs),Unfurnished,Open Parking,5620000,5848
+Satara,Sadar Bazar,Row House,627,1 BHK,1,3-5 years,Fully Furnished,Open Parking,2855000,4553
+Kolhapur,Ruikar Colony,Residential Plot,3393,Plot,0,New (0-1 yrs),Unfurnished,Roadside,10110000,2980
+Satara,Sadar Bazar,Row House,930,2 BHK,2,5-10 years,Unfurnished,Open Parking,3090000,3323
+Kolhapur,New Shahupuri,Bungalow / Villa,3199,3 BHK,3,10+ years,Semi-Furnished,2 Covered,18630000,5824
+Kolhapur,Nagala Park,Flat / Apartment,1364,3 BHK,3,10+ years,Unfurnished,1 Covered,6155000,4512
+Kolhapur,Rajarampuri,Row House,1377,3 BHK,3,10+ years,Unfurnished,Open Parking,6195000,4499
+Kolhapur,Kalamba,Residential Plot,3294,Plot,0,New (0-1 yrs),Unfurnished,Roadside,7385000,2242
+Kolhapur,Ruikar Colony,Bungalow / Villa,2158,4 BHK,4,1-3 years,Fully Furnished,2 Covered,12950000,6001
+Kolhapur,Rajarampuri,Bungalow / Villa,2982,4 BHK,4,1-3 years,Semi-Furnished,2 Covered,20530000,6885
+Pune,Hinjewadi,Residential Plot,1655,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8260000,4991
+Pune,Hinjewadi,Flat / Apartment,528,1 BHK,1,5-10 years,Fully Furnished,Open Parking,3910000,7405
+Kolhapur,Kasba Bawada,Residential Plot,1695,Plot,0,New (0-1 yrs),Unfurnished,Roadside,4615000,2723
+Kolhapur,Rajarampuri,Commercial Space,1384,Commercial,1,3-5 years,Unfurnished,Customer Parking,10385000,7504
+Kolhapur,Ruikar Colony,Commercial Space,1447,Commercial,1,5-10 years,Semi-Furnished,Customer Parking,8855000,6120
+Kolhapur,Shahupuri,Row House,1023,2 BHK,2,1-3 years,Unfurnished,Open Parking,6750000,6598
+Kolhapur,Tarabai Park,Commercial Space,1406,Commercial,1,3-5 years,Unfurnished,Customer Parking,11970000,8514
+Kolhapur,New Shahupuri,Row House,1390,3 BHK,3,New (0-1 yrs),Fully Furnished,1 Covered,8980000,6460
+Kolhapur,Ruikar Colony,Residential Plot,2685,Plot,0,New (0-1 yrs),Unfurnished,Roadside,8260000,3076
+Pune,Wakad,Commercial Space,1300,Commercial,1,1-3 years,Semi-Furnished,Customer Parking,16000000,12308
+Kolhapur,Kalamba,Row House,1366,3 BHK,3,1-3 years,Unfurnished,Open Parking,4905000,3591
+Kolhapur,Kalamba,Commercial Space,1666,Commercial,1,3-5 years,Unfurnished,Customer Parking,8230000,4940
+Kolhapur,Ruikar Colony,Commercial Space,1393,Commercial,1,10+ years,Unfurnished,Customer Parking,7865000,5646
+Kolhapur,Tarabai Park,Row House,599,1 BHK,1,1-3 years,Unfurnished,1 Covered,3765000,6285
+Kolhapur,Nagala Park,Row House,1085,2 BHK,2,New (0-1 yrs),Fully Furnished,1 Covered,8040000,7410
+Satara,Camp,Row House,1284,3 BHK,3,10+ years,Semi-Furnished,1 Covered,4575000,3563

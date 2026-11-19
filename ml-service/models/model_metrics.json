@@ -1,0 +1,33 @@
+{
+  "best_model": "Gradient Boosting Regressor",
+  "evaluation_results": {
+    "Linear Regression": {
+      "MAE": 1212032.05,
+      "RMSE": 1706737.94,
+      "R2_Score": 0.9038
+    },
+    "Random Forest Regressor": {
+      "MAE": 721399.36,
+      "RMSE": 1112341.84,
+      "R2_Score": 0.9591
+    },
+    "Gradient Boosting Regressor": {
+      "MAE": 677650.69,
+      "RMSE": 989682.31,
+      "R2_Score": 0.9676
+    }
+  },
+  "features_used": [
+    "city",
+    "locality",
+    "property_type",
+    "area_sqft",
+    "bhk",
+    "bathrooms",
+    "property_age",
+    "furnishing"
+  ],
+  "dataset_size": 1500,
+  "train_size": 1200,
+  "test_size": 300
+}
