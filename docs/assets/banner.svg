@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Real Estate Hub — AI-Powered Property Discovery, Valuation and Recommendation Platform">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="52%" stop-color="#0f2544"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="buildingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.04"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="38%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#glow2)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Architectural skyline illustration (right side) -->
+  <g transform="translate(760, 48)">
+    <!-- Back buildings -->
+    <rect x="40" y="130" width="66" height="162" rx="4" fill="url(#buildingGrad)" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
+    <rect x="118" y="88" width="76" height="204" rx="4" fill="url(#buildingGrad)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+    <rect x="206" y="38" width="90" height="254" rx="4" fill="url(#buildingGrad)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="308" y="106" width="72" height="186" rx="4" fill="url(#buildingGrad)" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1"/>
+
+    <!-- Roof spire & AI valuation spark -->
+    <line x1="251" y1="38" x2="251" y2="12" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="251" cy="10" r="4" fill="#fbbf24"/>
+    <circle cx="251" cy="10" r="10" fill="#fbbf24" fill-opacity="0.2"/>
+
+    <!-- Subtle lit windows -->
+    <g fill="#7dd3fc" fill-opacity="0.45">
+      <rect x="54" y="150" width="10" height="12" rx="1.5"/>
+      <rect x="74" y="150" width="10" height="12" rx="1.5"/>
+      <rect x="54" y="176" width="10" height="12" rx="1.5"/>
+      <rect x="74" y="202" width="10" height="12" rx="1.5"/>
+
+      <rect x="134" y="108" width="12" height="14" rx="1.5"/>
+      <rect x="158" y="108" width="12" height="14" rx="1.5"/>
+      <rect x="134" y="138" width="12" height="14" rx="1.5"/>
+      <rect x="158" y="168" width="12" height="14" rx="1.5" fill="#fbbf24" fill-opacity="0.75"/>
+      <rect x="134" y="198" width="12" height="14" rx="1.5"/>
+
+      <rect x="224" y="60" width="14" height="14" rx="2"/>
+      <rect x="248" y="60" width="14" height="14" rx="2" fill="#fbbf24" fill-opacity="0.8"/>
+      <rect x="272" y="60" width="10" height="14" rx="2"/>
+      <rect x="224" y="90" width="14" height="14" rx="2"/>
+      <rect x="248" y="90" width="14" height="14" rx="2"/>
+      <rect x="272" y="120" width="10" height="14" rx="2"/>
+      <rect x="224" y="120" width="14" height="14" rx="2" fill="#fbbf24" fill-opacity="0.65"/>
+      <rect x="248" y="150" width="14" height="14" rx="2"/>
+      <rect x="224" y="180" width="14" height="14" rx="2"/>
+      <rect x="248" y="210" width="14" height="14" rx="2"/>
+
+      <rect x="324" y="126" width="11" height="13" rx="1.5"/>
+      <rect x="348" y="126" width="11" height="13" rx="1.5"/>
+      <rect x="324" y="154" width="11" height="13" rx="1.5" fill="#fbbf24" fill-opacity="0.7"/>
+      <rect x="348" y="182" width="11" height="13" rx="1.5"/>
+    </g>
+
+    <!-- Rising AI valuation trend line overlay -->
+    <polyline points="18,225 84,196 148,178 214,132 278,108 354,68" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+    <circle cx="84" cy="196" r="3.5" fill="#0b1120" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="148" cy="178" r="3.5" fill="#0b1120" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="214" cy="132" r="3.5" fill="#0b1120" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="278" cy="108" r="3.5" fill="#0b1120" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="354" cy="68" r="5" fill="#fbbf24"/>
+
+    <!-- Floating stat pill on chart -->
+    <g transform="translate(0, 18)">
+      <rect width="176" height="58" rx="10" fill="#0f172a" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="14" y="22" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="0.8">MODEL ACCURACY</text>
+      <text x="14" y="45" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#fbbf24">R&#xB2; 0.9676</text>
+      <text x="118" y="44" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#38bdf8">GBR</text>
+    </g>
+  </g>
+
+  <!-- Left column content -->
+  <g transform="translate(64, 58)">
+    <!-- Eyebrow pill -->
+    <rect x="0" y="0" width="290" height="30" rx="15" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4" fill="#22d3ee"/>
+    <text x="32" y="19.5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7dd3fc" letter-spacing="1.1">FULL-STACK &#x2022; AI / ML PLATFORM</text>
+
+    <!-- Main Title -->
+    <text x="0" y="96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" fill="#f8fafc" letter-spacing="-1.2">Real Estate Hub</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="136" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">
+      AI-Powered Property Discovery, Price Valuation &amp; Smart Matching
+    </text>
+    <text x="0" y="164" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8">
+      Built for Kolhapur, Maharashtra &amp; regional hubs: Pune &#x2022; Mumbai &#x2022; Sangli &#x2022; Satara &#x2022; Karad
+    </text>
+
+    <!-- Bottom metric strip -->
+    <g transform="translate(0, 198)">
+      <!-- Metric 1 -->
+      <rect x="0" y="0" width="150" height="52" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="16" y="23" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">1,500</text>
+      <text x="16" y="41" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">DATASET RECORDS</text>
+
+      <!-- Metric 2 -->
+      <rect x="164" y="0" width="150" height="52" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="180" y="23" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#38bdf8">6 Cities</text>
+      <text x="180" y="41" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">REGIONAL COVERAGE</text>
+
+      <!-- Metric 3 -->
+      <rect x="328" y="0" width="150" height="52" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="344" y="23" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#34d399">3 Portals</text>
+      <text x="344" y="41" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">BUYER &#x2022; SELLER &#x2022; ADMIN</text>
+
+      <!-- Metric 4 -->
+      <rect x="492" y="0" width="150" height="52" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="508" y="23" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#fbbf24">24+ APIs</text>
+      <text x="508" y="41" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#94a3b8">REST + FASTAPI ML</text>
+    </g>
+  </g>
+</svg>
